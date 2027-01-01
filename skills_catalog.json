@@ -1,5 +1,5 @@
 {
-  "version": "1.29.0",
+  "version": "1.30.0",
   "public_skills": [
     {
       "name": "local-video-preflight",
@@ -844,6 +844,24 @@
     {
       "name": "local-frame-reference-patch-relative-review",
       "description": "Compare actual RGB means in matched explicit regions across two authorized videos.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "blender-camera-pan-reveal-study",
+      "description": "Animate fixed-position camera yaw to reveal a separate subject.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "blender-seedling-wind-bend-study",
+      "description": "Animate an anchored stem bending with attached leaves and fixed roots.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "blender-character-look-at-reaction-study",
+      "description": "Animate independent toy head and eye reactions towards declared targets.",
       "tier": "public",
       "price_usd": 0
     }

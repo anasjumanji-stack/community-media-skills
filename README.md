@@ -1,9 +1,12 @@
 # Local Video Quality Skills
 
-One hundred forty-one original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow, OpenCV and Blender for the relevant production skills.
+One hundred forty-four original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow, OpenCV and Blender for the relevant production skills.
 
 | Skill | Description |
 |---|---|
+| `blender-camera-pan-reveal-study` | Animate fixed-position camera yaw to reveal a separate subject. |
+| `blender-seedling-wind-bend-study` | Animate an anchored stem bending with attached leaves and fixed roots. |
+| `blender-character-look-at-reaction-study` | Animate independent toy head and eye reactions towards declared targets. |
 | `local-audio-near-rail-run-review` | Review consecutive near-rail sample runs and measured durations. |
 | `srt-to-vtt-verified-conversion` | Convert approved local SRT into WebVTT with verified text and time roundtrip. |
 | `local-video-black-frame-run-review` | Group consecutive sampled near-black full-frame candidates. |
@@ -283,6 +286,9 @@ python -B -m unittest discover -s skills/local-audio-near-rail-run-review/tests 
 python -B -m unittest discover -s skills/srt-to-vtt-verified-conversion/scripts -v
 python -B -m unittest discover -s skills/local-video-black-frame-run-review/tests -v
 python -B -m unittest discover -s skills/local-frame-reference-patch-relative-review/tests -v
+python -B -m unittest discover -s tests -p test_camera_pan_reveal.py -v
+blender -b --factory-startup --disable-autoexec -t 2 --python-exit-code 2 -P skills/blender-seedling-wind-bend-study/scripts/test_bend.py
+blender -b --factory-startup --disable-autoexec -t 2 --python-exit-code 2 -P skills/blender-character-look-at-reaction-study/tests/test_look.py
 python -B skills/public-release-check/scripts/github_public_guard.py .
 ```
 

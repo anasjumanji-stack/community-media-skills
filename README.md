@@ -1,6 +1,6 @@
 # Local Video Quality Skills
 
-Seven original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library and existing FFmpeg/FFprobe binaries.
+Nine original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow.
 
 | Skill | Description |
 |---|---|
@@ -10,11 +10,13 @@ Seven original reusable agent skills for local media QA. No external model, acco
 | `asset-duplicate-review` | Compare an explicit list of authorized assets without modification; optional local visual hash review. |
 | `subtitle-timing-audit` | Check SRT structure, reading-time heuristics and cross-track timestamp alignment. |
 | `community-idea-review` | Normalize explicit public GitHub links into a deduplicated review queue. |
+| `render-queue-verifier` | Verify local manifest and output integrity, resume candidates and duplicate claims; never infer publication. |
+| `image-improvement-comparison` | Compare before/after stills with measured dimensions and bounded visual difference proxies. |
 | `public-release-check` | Screen a deliberately staged text-only public release for likely credentials and unsafe file kinds; manual review still required. |
 
 ## Use
 
-Point an agent at the corresponding `SKILL.md` and follow its workflow. Media scripts accept explicit local files and emit structured JSON to standard output. They do not upload or edit media. Dependencies: Python 3.10+ and an existing FFmpeg/FFprobe installation with the needed demuxers and decoders. The media tools accept MP4/MOV containers and WAV/MP3 audio references only; forced demuxers, disabled external MOV references, explicit local protocols, and bounded reads limit accidental access. Run on trusted or isolated inputs; no parser or scanner is invulnerable.
+Point an agent at the corresponding `SKILL.md` and follow its workflow. Media scripts accept explicit local files and emit structured JSON to standard output. They do not upload or edit media. Dependencies: Python 3.10+ and an existing FFmpeg/FFprobe installation with the needed demuxers and decoders. The video and audio preflight tools accept MP4/MOV containers and WAV/MP3 audio references only; forced demuxers, disabled external MOV references, explicit local protocols, and bounded reads limit accidental access. Run on trusted or isolated inputs; no parser or scanner is invulnerable.
 
 Run the offline synthetic suites:
 
@@ -24,6 +26,7 @@ python -B -m unittest discover -s skills/public-release-check/scripts -p test_gu
 python -B -m unittest discover -s skills/scene-choreography/scripts -p test_plan_motion.py -v
 python -B -m unittest discover -s skills/asset-duplicate-review/scripts -p test_review.py -v
 python -B -m unittest discover -s skills/community-idea-review/scripts -p test_catalog.py -v
+python -B -m unittest discover -s skills/image-improvement-comparison/scripts -p test_compare.py -v
 python -B skills/public-release-check/scripts/github_public_guard.py .
 ```
 

@@ -1,5 +1,5 @@
 {
-  "version": "1.1.0",
+  "version": "1.2.0",
   "public_skills": [
     {
       "name": "local-video-preflight",
@@ -40,6 +40,18 @@
     {
       "name": "community-idea-review",
       "description": "Normalize and deduplicate explicit public project links for independent official review.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "render-queue-verifier",
+      "description": "Verify a local render ledger, distinct outputs, file integrity, and safe resume candidates; does not establish publication.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "image-improvement-comparison",
+      "description": "Compare explicit before/after stills for dimensions, edge and residual proxies without claiming quality gains.",
       "tier": "public",
       "price_usd": 0
     }

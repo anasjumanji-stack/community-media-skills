@@ -1,9 +1,10 @@
 # Local Video Quality Skills
 
-One hundred seventy-three original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow, OpenCV and Blender for the relevant production skills.
+One hundred seventy-four original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow, OpenCV and Blender for the relevant production skills.
 
 | Skill | Description |
 |---|---|
+| `local-frame-to-pcm-grid-plan` | Map rational constant-rate video boundaries to integer PCM slots without accumulating rounding drift. |
 | `local-pcm-slot-assembly` | Assemble exact timed PCM WAV slots with checked byte preservation and zero gaps. |
 | `local-alpha-composite-preview` | Preview a straight-alpha PNG over two contrasting opaque backgrounds without resizing. |
 | `local-pcm-waveform-preview` | Create a measured bounded per-channel min/max PCM waveform preview. |
@@ -347,6 +348,7 @@ blender -b --factory-startup --disable-autoexec -t 2 --python-exit-code 2 -P ski
 python -B -m unittest discover -s tests -p test_public_partition_review.py -v
 python -B -m unittest discover -s skills/local-pcm-slot-assembly/scripts -v
 python -B -m unittest discover -s skills/local-alpha-composite-preview/scripts -v
+python -B -m unittest discover -s skills/local-frame-to-pcm-grid-plan/scripts -v
 python -B skills/public-release-partitioned-review/scripts/review.py . --batch-size 250
 ```
 

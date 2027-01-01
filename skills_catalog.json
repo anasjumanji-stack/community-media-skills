@@ -1,5 +1,5 @@
 {
-  "version": "1.35.0",
+  "version": "1.36.0",
   "public_skills": [
     {
       "name": "local-video-preflight",
@@ -1036,6 +1036,12 @@
     {
       "name": "local-alpha-composite-preview",
       "description": "Preview a straight-alpha PNG over two contrasting opaque backgrounds without resizing.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "local-frame-to-pcm-grid-plan",
+      "description": "Map rational constant-rate video boundaries to integer PCM slots without accumulating rounding drift.",
       "tier": "public",
       "price_usd": 0
     }

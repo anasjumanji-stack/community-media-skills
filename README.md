@@ -1,6 +1,6 @@
 # Local Video Quality Skills
 
-Sixty-two original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow, OpenCV and Blender for the relevant production skills.
+Sixty-five original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow, OpenCV and Blender for the relevant production skills.
 
 | Skill | Description |
 |---|---|
@@ -65,6 +65,9 @@ Sixty-two original reusable agent skills for local media QA. No external model, 
 | `local-video-loudness-screen` | Measure actual full-stream integrated loudness and estimated true peak, without normalization. |
 | `subtitle-safe-zone-preview` | Draw transparent safe-area and subtitle-block geometry guides from a declared layout. |
 | `blender-motion-path-sample-review` | Evaluate synthetic keyframed object/camera paths and large step flags. |
+| `local-png-sequence-manifest-review` | Audit explicit frame index, size and hash manifest declarations. |
+| `local-media-aspect-ratio-review` | Verify actual media aspect and rotation metadata against declared display ratio. |
+| `local-av-stream-alignment-review` | Inspect actual decoded stream presentation timeline overlap and offsets. |
 | `public-release-check` | Screen a deliberately staged text-only public release for likely credentials and unsafe file kinds; manual review still required. |
 
 ## Use
@@ -126,6 +129,9 @@ blender -b -t 2 --python-exit-code 1 -P skills/blender-gesture-arc-study/tests/t
 blender -b --factory-startup -t 2 --python-exit-code 2 -P skills/blender-depth-of-field-study/scripts/test_dof.py
 python -B -m unittest discover -s skills/local-video-loudness-screen/tests -v
 python -B -m unittest discover -s skills/subtitle-safe-zone-preview/scripts -p test_guide.py -v
+python -B -m unittest discover -s skills/local-png-sequence-manifest-review/scripts -p test_review.py -v
+python -B -m unittest discover -s skills/local-media-aspect-ratio-review/tests -v
+python -B -m unittest discover -s skills/local-av-stream-alignment-review/tests -v
 python -B skills/public-release-check/scripts/github_public_guard.py .
 ```
 

@@ -1,5 +1,5 @@
 {
-  "version": "1.13.0",
+  "version": "1.14.0",
   "public_skills": [
     {
       "name": "local-video-preflight",
@@ -370,6 +370,24 @@
     {
       "name": "blender-motion-path-sample-review",
       "description": "Sample actual evaluated synthetic object and camera paths each frame and flag large displacements or camera-only motion.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "local-png-sequence-manifest-review",
+      "description": "Review explicit render-frame index and size/hash declarations for sequence consistency; no image read.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "local-media-aspect-ratio-review",
+      "description": "Inspect actual MP4 pixel/display aspect and rotation metadata against explicit expected ratio.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "local-av-stream-alignment-review",
+      "description": "Review observed decoded audio/video presentation timing intervals and overlap without claiming content synchronization.",
       "tier": "public",
       "price_usd": 0
     }

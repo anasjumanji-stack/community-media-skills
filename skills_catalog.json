@@ -1,5 +1,5 @@
 {
-  "version": "1.14.0",
+  "version": "1.15.0",
   "public_skills": [
     {
       "name": "local-video-preflight",
@@ -388,6 +388,30 @@
     {
       "name": "local-av-stream-alignment-review",
       "description": "Review observed decoded audio/video presentation timing intervals and overlap without claiming content synchronization.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "blender-rolling-object-study",
+      "description": "Create new marked Blender sphere rolling along a flat plane with coordinated radius-distance and angle keys.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "blender-pendulum-motion-study",
+      "description": "Evaluate a fresh synthetic keyframed pendulum study with fixed length and bounded small-angle illustrative timing.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "caption-word-time-range-review",
+      "description": "Review explicit numeric word and cue timing coverage, containment and intervals, without inspecting spoken text.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "local-frame-border-screen",
+      "description": "Screen selected actual video frames for possible near-black edge-strip candidates with explicit parameters.",
       "tier": "public",
       "price_usd": 0
     }

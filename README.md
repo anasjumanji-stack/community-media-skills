@@ -1,6 +1,6 @@
 # Local Video Quality Skills
 
-Sixty-five original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow, OpenCV and Blender for the relevant production skills.
+Sixty-nine original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow, OpenCV and Blender for the relevant production skills.
 
 | Skill | Description |
 |---|---|
@@ -68,6 +68,10 @@ Sixty-five original reusable agent skills for local media QA. No external model,
 | `local-png-sequence-manifest-review` | Audit explicit frame index, size and hash manifest declarations. |
 | `local-media-aspect-ratio-review` | Verify actual media aspect and rotation metadata against declared display ratio. |
 | `local-av-stream-alignment-review` | Inspect actual decoded stream presentation timeline overlap and offsets. |
+| `blender-rolling-object-study` | Prototype same-radius sphere translation and angular rolling contact. |
+| `blender-pendulum-motion-study` | Evaluate synthetic pivot, rod and bob keyframes and fixed-length motion. |
+| `caption-word-time-range-review` | Review declared word-to-cue timing intervals and coverage. |
+| `local-frame-border-screen` | Screen actual sampled raster edges for near-black candidate strips. |
 | `public-release-check` | Screen a deliberately staged text-only public release for likely credentials and unsafe file kinds; manual review still required. |
 
 ## Use
@@ -132,6 +136,9 @@ python -B -m unittest discover -s skills/subtitle-safe-zone-preview/scripts -p t
 python -B -m unittest discover -s skills/local-png-sequence-manifest-review/scripts -p test_review.py -v
 python -B -m unittest discover -s skills/local-media-aspect-ratio-review/tests -v
 python -B -m unittest discover -s skills/local-av-stream-alignment-review/tests -v
+blender -b -t 2 --python-exit-code 1 -P skills/blender-rolling-object-study/tests/test_rolling.py
+python -B -m unittest discover -s skills/caption-word-time-range-review/scripts -p test_review.py -v
+python -B -m unittest discover -s skills/local-frame-border-screen/tests -v
 python -B skills/public-release-check/scripts/github_public_guard.py .
 ```
 

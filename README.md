@@ -1,9 +1,13 @@
 # Local Video Quality Skills
 
-One hundred four original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow, OpenCV and Blender for the relevant production skills.
+One hundred eight original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow, OpenCV and Blender for the relevant production skills.
 
 | Skill | Description |
 |---|---|
+| `local-audio-envelope-continuity-review` | Review declared adjacent active-window RMS envelope jumps. |
+| `local-audio-sample-dropout-review` | Review exact-zero sample runs outside declared intentional silence. |
+| `blender-sliding-panel-motion-study` | Animate a constrained sliding panel with evaluated rail and stop checks. |
+| `blender-animated-shadow-study` | Animate a moving blocker under fixed light and camera with sampled shadow movement. |
 | `subtitle-safe-word-highlight-plan` | Review explicit token activation windows and detect overlapping or missing highlights. |
 | `caption-gap-classification-review` | Review full caption-free gap coverage and explicit manually reviewed classifications. |
 | `local-frame-pixel-artifact-grid-review` | Compare declared grid-boundary finite differences with neighboring interior candidates. |
@@ -209,6 +213,10 @@ python -B -m unittest discover -s skills/subtitle-safe-word-highlight-plan/scrip
 python -B -m unittest discover -s skills/caption-gap-classification-review/scripts -v
 python -B -m unittest discover -s skills/local-frame-pixel-artifact-grid-review/tests -v
 python -B -m unittest discover -s skills/local-frame-histogram-drift-review/tests -v
+python -B -m unittest discover -s skills/local-audio-envelope-continuity-review/tests -v
+python -B -m unittest discover -s skills/local-audio-sample-dropout-review/tests -v
+python -B -m unittest discover -s tests -p test_sliding_panel.py -v
+python -B -m unittest discover -s tests -p test_animated_shadow.py -v
 python -B skills/public-release-check/scripts/github_public_guard.py .
 ```
 

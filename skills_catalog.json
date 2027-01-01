@@ -1,5 +1,5 @@
 {
-  "version": "1.22.0",
+  "version": "1.23.0",
   "public_skills": [
     {
       "name": "local-video-preflight",
@@ -622,6 +622,30 @@
     {
       "name": "local-frame-histogram-drift-review",
       "description": "Compare normalized grayscale histogram drift across declared sampled pairs.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "local-audio-envelope-continuity-review",
+      "description": "Review declared adjacent active-window RMS envelope jumps.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "local-audio-sample-dropout-review",
+      "description": "Review exact-zero sample runs outside declared intentional silence.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "blender-sliding-panel-motion-study",
+      "description": "Animate a constrained sliding panel with evaluated rail and stop checks.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "blender-animated-shadow-study",
+      "description": "Animate a moving blocker under fixed light and camera with sampled shadow movement.",
       "tier": "public",
       "price_usd": 0
     }

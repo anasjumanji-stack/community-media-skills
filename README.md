@@ -1,9 +1,22 @@
 # Local Video Quality Skills
 
-One hundred fifty-eight original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow, OpenCV and Blender for the relevant production skills.
+One hundred seventy-one original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow, OpenCV and Blender for the relevant production skills.
 
 | Skill | Description |
 |---|---|
+| `local-pcm-waveform-preview` | Create a measured bounded per-channel min/max PCM waveform preview. |
+| `local-pcm-sample-range-export` | Export a declared exact frame range without changing PCM sample bytes. |
+| `blender-curtain-part-reveal-study` | Animate articulated curtain panels parting for an evaluated central reveal. |
+| `blender-cinematic-light-contrast-ratio-study` | Review fixed key/fill light contrast changes using actual synthetic render samples. |
+| `blender-cloud-layer-drift-study` | Animate independent original cloud layers with measured relative motion. |
+| `blender-runoff-channel-flow-study` | Animate distinct markers moving along a bounded curved downhill channel. |
+| `blender-articulated-hand-curl-study` | Animate separate toy finger links and measure tip contact proxies. |
+| `blender-character-turn-and-settle-study` | Animate anchored toy torso turning with anticipation and settling. |
+| `public-release-partitioned-review` | Scan every staged public file through complete bounded partitions using the unchanged sibling guard. |
+| `local-srt-cue-range-split` | Extract an explicit contiguous SRT cue ID range with unchanged text and timestamps. |
+| `local-vtt-explicit-time-shift` | Shift explicitly selected compatible WebVTT timestamps with inverse verification. |
+| `local-video-keyframe-spacing-review` | Review actual selected packet keyframe PTS spacing with explicit thresholds. |
+| `local-frame-safe-crop-compare` | Compare explicit decoded crop regions with aspect-preserving bounded diagnostic panels. |
 | `local-h264-square-pixel-metadata-fix` | Repair explicit square-pixel H264 metadata and verify decoded audio and video samples. |
 | `local-vtt-to-srt-verified-conversion` | Convert explicit compatible WebVTT cues to SRT with semantic roundtrip. |
 | `local-audio-reference-sample-coverage-review` | Compare selected authorized reference PCM range at a fixed candidate offset. |
@@ -317,7 +330,20 @@ python -B -m unittest discover -s skills/local-video-frame-duration-summary-revi
 python -B -m unittest discover -s tests -p test_fixed_focal_reveal.py -v
 blender -b --factory-startup --disable-autoexec -t 2 --python-exit-code 2 -P skills/blender-leaf-shadow-sway-study/scripts/test_shadow.py
 blender -b --factory-startup --disable-autoexec -t 2 --python-exit-code 2 -P skills/blender-character-seated-reach-study/tests/test_seated.py
-python -B skills/public-release-check/scripts/github_public_guard.py .
+python -B -m unittest discover -s skills/local-srt-cue-range-split/scripts -v
+python -B -m unittest discover -s skills/local-vtt-explicit-time-shift/scripts -v
+python -B -m unittest discover -s skills/local-video-keyframe-spacing-review/tests -v
+python -B -m unittest discover -s skills/local-frame-safe-crop-compare/tests -v
+python -B -m unittest discover -s skills/local-pcm-waveform-preview/tests -v
+python -B -m unittest discover -s skills/local-pcm-sample-range-export/tests -v
+python -B -m unittest discover -s tests -p test_curtain_part.py -v
+python -B -m unittest discover -s tests -p test_light_contrast.py -v
+blender -b --factory-startup --disable-autoexec -t 2 --python-exit-code 2 -P skills/blender-cloud-layer-drift-study/scripts/test_clouds.py
+blender -b --factory-startup --disable-autoexec -t 2 --python-exit-code 2 -P skills/blender-runoff-channel-flow-study/scripts/test_channel.py
+blender -b --factory-startup --disable-autoexec -t 2 --python-exit-code 2 -P skills/blender-articulated-hand-curl-study/tests/test_hand.py
+blender -b --factory-startup --disable-autoexec -t 2 --python-exit-code 2 -P skills/blender-character-turn-and-settle-study/tests/test_turn.py
+python -B -m unittest discover -s tests -p test_public_partition_review.py -v
+python -B skills/public-release-partitioned-review/scripts/review.py . --batch-size 250
 ```
 
 All test media is synthesized in temporary directories; no real media, model checkpoints or account information are included.

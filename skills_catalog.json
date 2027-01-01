@@ -1,5 +1,5 @@
 {
-  "version": "1.33.0",
+  "version": "1.34.0",
   "public_skills": [
     {
       "name": "local-video-preflight",
@@ -946,6 +946,84 @@
     {
       "name": "blender-character-seated-reach-study",
       "description": "Animate a stylized seated reach with measured hand path and fixed pelvis.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "local-srt-cue-range-split",
+      "description": "Extract an explicit contiguous SRT cue ID range with unchanged text and timestamps.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "local-vtt-explicit-time-shift",
+      "description": "Shift explicitly selected compatible WebVTT timestamps with inverse verification.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "local-video-keyframe-spacing-review",
+      "description": "Review actual selected packet keyframe PTS spacing with explicit thresholds.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "local-frame-safe-crop-compare",
+      "description": "Compare explicit decoded crop regions with aspect-preserving bounded diagnostic panels.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "local-pcm-waveform-preview",
+      "description": "Create a measured bounded per-channel min/max PCM waveform preview.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "local-pcm-sample-range-export",
+      "description": "Export a declared exact frame range without changing PCM sample bytes.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "blender-curtain-part-reveal-study",
+      "description": "Animate articulated curtain panels parting for an evaluated central reveal.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "blender-cinematic-light-contrast-ratio-study",
+      "description": "Review fixed key/fill light contrast changes using actual synthetic render samples.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "blender-cloud-layer-drift-study",
+      "description": "Animate independent original cloud layers with measured relative motion.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "blender-runoff-channel-flow-study",
+      "description": "Animate distinct markers moving along a bounded curved downhill channel.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "blender-articulated-hand-curl-study",
+      "description": "Animate separate toy finger links and measure tip contact proxies.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "blender-character-turn-and-settle-study",
+      "description": "Animate anchored toy torso turning with anticipation and settling.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "public-release-partitioned-review",
+      "description": "Scan every staged public file through complete bounded partitions using the unchanged sibling guard.",
       "tier": "public",
       "price_usd": 0
     }

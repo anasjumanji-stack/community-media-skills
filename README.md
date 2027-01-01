@@ -1,9 +1,11 @@
 # Local Video Quality Skills
 
-One hundred twenty-nine original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow, OpenCV and Blender for the relevant production skills.
+One hundred thirty-one original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow, OpenCV and Blender for the relevant production skills.
 
 | Skill | Description |
 |---|---|
+| `local-audio-attack-decay-envelope-review` | Measure bounded observed RMS rise and fall interval crossings within an explicit cue. |
+| `local-audio-band-energy-screen` | Compare representative frequency-group energy proxies in a bounded window. |
 | `blender-dewdrop-leaf-slide-study` | Animate an original bead sliding on a curved leaf with measured contact proxy. |
 | `blender-seed-shell-opening-study` | Animate two original seed shells opening to reveal a stationary core. |
 | `blender-carrying-character-blocking-study` | Animate a toy-like carrier with independently checked two hand contacts. |
@@ -259,6 +261,8 @@ python -B -m unittest discover -s skills/caption-number-format-consistency-revie
 python -B -m unittest discover -s skills/subtitle-track-duration-edge-review/scripts -v
 python -B -m unittest discover -s skills/local-frame-foreground-color-change-review/tests -v
 python -B -m unittest discover -s skills/local-frame-temporal-noise-screen/tests -v
+python -B -m unittest discover -s skills/local-audio-attack-decay-envelope-review/tests -v
+python -B -m unittest discover -s skills/local-audio-band-energy-screen/tests -v
 python -B skills/public-release-check/scripts/github_public_guard.py .
 ```
 

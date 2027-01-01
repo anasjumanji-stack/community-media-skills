@@ -1,5 +1,5 @@
 {
-  "version": "1.27.0",
+  "version": "1.28.0",
   "public_skills": [
     {
       "name": "local-video-preflight",
@@ -772,6 +772,18 @@
     {
       "name": "local-frame-temporal-noise-screen",
       "description": "Screen paired pixel differences within an explicitly declared static ROI.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "local-audio-attack-decay-envelope-review",
+      "description": "Measure bounded observed RMS rise and fall interval crossings within an explicit cue.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "local-audio-band-energy-screen",
+      "description": "Compare representative frequency-group energy proxies in a bounded window.",
       "tier": "public",
       "price_usd": 0
     }

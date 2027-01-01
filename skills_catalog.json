@@ -1,5 +1,5 @@
 {
-  "version": "1.15.0",
+  "version": "1.16.0",
   "public_skills": [
     {
       "name": "local-video-preflight",
@@ -412,6 +412,12 @@
     {
       "name": "local-frame-border-screen",
       "description": "Screen selected actual video frames for possible near-black edge-strip candidates with explicit parameters.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "local-media-qc-orchestrator",
+      "description": "Run seven fixed local media QC checks with an explicit profile; aggregate actual outcomes without permitting publication.",
       "tier": "public",
       "price_usd": 0
     }

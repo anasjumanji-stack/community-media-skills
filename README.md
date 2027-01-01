@@ -1,9 +1,10 @@
 # Local Video Quality Skills
 
-Sixty-nine original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow, OpenCV and Blender for the relevant production skills.
+Seventy original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow, OpenCV and Blender for the relevant production skills.
 
 | Skill | Description |
 |---|---|
+| `local-media-qc-orchestrator` | Run seven fixed sibling QC checks with delivery criteria and collect actual technical outcomes. |
 | `local-video-preflight` | Verify local streams, full decode, delivery profile, audio onset and optional reference-audio preservation. |
 | `scene-motion-audit` | Flag repeated frame samples, low-motion intervals and declared shot-boundary changes for human review. |
 | `scene-choreography` | Generate normalized anticipation/action/settle keys and inspect physical contacts before rendering. |
@@ -139,6 +140,7 @@ python -B -m unittest discover -s skills/local-av-stream-alignment-review/tests 
 blender -b -t 2 --python-exit-code 1 -P skills/blender-rolling-object-study/tests/test_rolling.py
 python -B -m unittest discover -s skills/caption-word-time-range-review/scripts -p test_review.py -v
 python -B -m unittest discover -s skills/local-frame-border-screen/tests -v
+python -B -m unittest discover -s tests -p test_local_qc_orchestration.py -v
 python -B skills/public-release-check/scripts/github_public_guard.py .
 ```
 

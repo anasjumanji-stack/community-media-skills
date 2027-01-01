@@ -1,5 +1,5 @@
 {
-  "version": "1.16.0",
+  "version": "1.17.0",
   "public_skills": [
     {
       "name": "local-video-preflight",
@@ -418,6 +418,36 @@
     {
       "name": "local-media-qc-orchestrator",
       "description": "Run seven fixed local media QC checks with an explicit profile; aggregate actual outcomes without permitting publication.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "local-decoded-media-equivalence-review",
+      "description": "Compare full decoded canonical stream digests after metadata-only remux.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "subtitle-shot-boundary-review",
+      "description": "Check declared caption crossings and near edges at shot cuts.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "subtitle-caption-density-review",
+      "description": "Measure occupied caption fraction and rapid cue onset runs within declared segments.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "local-frame-dynamic-range-review",
+      "description": "Measure grayscale percentiles and near-clipping fractions of sampled frames.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "local-frame-color-saturation-review",
+      "description": "Measure sampled saturation quantiles and fraction exceeding a declared threshold.",
       "tier": "public",
       "price_usd": 0
     }

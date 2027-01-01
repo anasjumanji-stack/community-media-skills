@@ -1,9 +1,14 @@
 # Local Video Quality Skills
 
-Seventy original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow, OpenCV and Blender for the relevant production skills.
+Seventy-five original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow, OpenCV and Blender for the relevant production skills.
 
 | Skill | Description |
 |---|---|
+| `local-decoded-media-equivalence-review` | Compare full decoded canonical stream digests after metadata-only remux. |
+| `subtitle-shot-boundary-review` | Check declared caption crossings and near edges at shot cuts. |
+| `subtitle-caption-density-review` | Measure occupied caption fraction and rapid cue onset runs within declared segments. |
+| `local-frame-dynamic-range-review` | Measure grayscale percentiles and near-clipping fractions of sampled frames. |
+| `local-frame-color-saturation-review` | Measure sampled saturation quantiles and fraction exceeding a declared threshold. |
 | `local-media-qc-orchestrator` | Run seven fixed sibling QC checks with delivery criteria and collect actual technical outcomes. |
 | `local-video-preflight` | Verify local streams, full decode, delivery profile, audio onset and optional reference-audio preservation. |
 | `scene-motion-audit` | Flag repeated frame samples, low-motion intervals and declared shot-boundary changes for human review. |
@@ -141,6 +146,11 @@ blender -b -t 2 --python-exit-code 1 -P skills/blender-rolling-object-study/test
 python -B -m unittest discover -s skills/caption-word-time-range-review/scripts -p test_review.py -v
 python -B -m unittest discover -s skills/local-frame-border-screen/tests -v
 python -B -m unittest discover -s tests -p test_local_qc_orchestration.py -v
+python -B -m unittest discover -s tests -p test_local_decoded_media_equivalence.py -v
+python -B -m unittest discover -s skills/subtitle-shot-boundary-review/scripts -v
+python -B -m unittest discover -s skills/subtitle-caption-density-review/scripts -v
+python -B -m unittest discover -s skills/local-frame-dynamic-range-review/tests -v
+python -B -m unittest discover -s skills/local-frame-color-saturation-review/tests -v
 python -B skills/public-release-check/scripts/github_public_guard.py .
 ```
 

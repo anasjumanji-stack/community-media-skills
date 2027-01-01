@@ -1,5 +1,5 @@
 {
-  "version": "1.8.0",
+  "version": "1.9.0",
   "public_skills": [
     {
       "name": "local-video-preflight",
@@ -166,6 +166,18 @@
     {
       "name": "audio-window-drift-review",
       "description": "Compare bounded selected windows of matching PCM WAVs to estimate coarse signed timing lag and drift; no editing or full-track proof.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "synthetic-test-coverage-ledger-review",
+      "description": "Review declared requirement-to-test links, positive and negative cases, current run IDs and evidence labels without executing tests.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "api-permission-contract-review",
+      "description": "Review an authorized own-service all-of permission design and synthetic expected allow/deny scenarios offline.",
       "tier": "public",
       "price_usd": 0
     }

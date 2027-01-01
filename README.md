@@ -1,6 +1,6 @@
 # Local Video Quality Skills
 
-Twenty-eight original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow and OpenCV.
+Thirty original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow and OpenCV.
 
 | Skill | Description |
 |---|---|
@@ -31,6 +31,8 @@ Twenty-eight original reusable agent skills for local media QA. No external mode
 | `api-response-fixture-review` | Check explicitly provided synthetic response shapes against declared requirements. |
 | `character-framing-review` | Review projected subject framing and declared action occlusion from supplied design metadata. |
 | `audio-window-drift-review` | Compare selected authorized PCM windows with bounded waveform correlation and coarse lag. |
+| `synthetic-test-coverage-ledger-review` | Review declared positive/negative requirement traceability and current evidence labels. |
+| `api-permission-contract-review` | Review owner-authorized API permission designs with declared synthetic scenarios. |
 | `public-release-check` | Screen a deliberately staged text-only public release for likely credentials and unsafe file kinds; manual review still required. |
 
 ## Use
@@ -59,6 +61,7 @@ python -B -m unittest discover -s skills/public-repo-release-diff-review/scripts
 python -B -m unittest discover -s skills/color-contrast-overlay-review/scripts -p test_review.py -v
 python -B -m unittest discover -s skills/character-framing-review/tests -v
 python -B -m unittest discover -s skills/audio-window-drift-review/tests -v
+python -B -m unittest discover -s skills/synthetic-test-coverage-ledger-review/scripts -p test_review.py -v
 python -B skills/public-release-check/scripts/github_public_guard.py .
 ```
 

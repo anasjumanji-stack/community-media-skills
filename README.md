@@ -1,6 +1,6 @@
 # Local Video Quality Skills
 
-Thirty original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow and OpenCV.
+Thirty-five original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow, OpenCV and Blender for the relevant production skills.
 
 | Skill | Description |
 |---|---|
@@ -33,6 +33,11 @@ Thirty original reusable agent skills for local media QA. No external model, acc
 | `audio-window-drift-review` | Compare selected authorized PCM windows with bounded waveform correlation and coarse lag. |
 | `synthetic-test-coverage-ledger-review` | Review declared positive/negative requirement traceability and current evidence labels. |
 | `api-permission-contract-review` | Review owner-authorized API permission designs with declared synthetic scenarios. |
+| `shot-palette-planner` | Generate controlled linear-light palette swatches from explicit colors. |
+| `camera-cut-plan-builder` | Compute mathematical draft perspective camera positions and projected subject bounds. |
+| `organic-surface-material-presets` | Build original Blender matte procedural bark, stone, soil and clay materials with optional explicit assignment. |
+| `local-contact-sheet-maker` | Decode and label selected actual local MP4 frames for sampled inspection. |
+| `cinematic-lighting-rig` | Create an explicit original Blender three-point light rig and compare small synthetic renders. |
 | `public-release-check` | Screen a deliberately staged text-only public release for likely credentials and unsafe file kinds; manual review still required. |
 
 ## Use
@@ -62,6 +67,10 @@ python -B -m unittest discover -s skills/color-contrast-overlay-review/scripts -
 python -B -m unittest discover -s skills/character-framing-review/tests -v
 python -B -m unittest discover -s skills/audio-window-drift-review/tests -v
 python -B -m unittest discover -s skills/synthetic-test-coverage-ledger-review/scripts -p test_review.py -v
+python -B -m unittest discover -s skills/shot-palette-planner/scripts -p test_plan.py -v
+blender -b -t 2 --python-exit-code 1 -P skills/organic-surface-material-presets/tests/test_materials.py
+python -B -m unittest discover -s skills/local-contact-sheet-maker/tests -v
+blender -b --factory-startup -t 2 --python-exit-code 2 -P skills/cinematic-lighting-rig/scripts/test_rig.py
 python -B skills/public-release-check/scripts/github_public_guard.py .
 ```
 

@@ -1,5 +1,5 @@
 {
-  "version": "1.9.0",
+  "version": "1.10.0",
   "public_skills": [
     {
       "name": "local-video-preflight",
@@ -178,6 +178,36 @@
     {
       "name": "api-permission-contract-review",
       "description": "Review an authorized own-service all-of permission design and synthetic expected allow/deny scenarios offline.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "shot-palette-planner",
+      "description": "Plan coherent linear-light shadow, midtone, highlight and ambient sRGB swatches with optional caption contrast estimates.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "camera-cut-plan-builder",
+      "description": "Compute draft perspective camera positions for supplied subject bounds, safe-frame dimensions and wide/medium/detail shot occupancy.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "organic-surface-material-presets",
+      "description": "Create new deterministic Blender procedural matte bark, stone, soil and clay materials using local shader nodes and explicit assignment only.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "local-contact-sheet-maker",
+      "description": "Extract selected actual local MP4 frames into a labeled in-memory contact sheet for representative manual quality review.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "cinematic-lighting-rig",
+      "description": "Author an explicit original key, fill and rim Blender lighting rig on a new synthetic scene and optionally compare tiny test renders.",
       "tier": "public",
       "price_usd": 0
     }

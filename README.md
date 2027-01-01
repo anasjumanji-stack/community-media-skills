@@ -1,9 +1,16 @@
 # Local Video Quality Skills
 
-One hundred fifty-one original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow, OpenCV and Blender for the relevant production skills.
+One hundred fifty-eight original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow, OpenCV and Blender for the relevant production skills.
 
 | Skill | Description |
 |---|---|
+| `local-h264-square-pixel-metadata-fix` | Repair explicit square-pixel H264 metadata and verify decoded audio and video samples. |
+| `local-vtt-to-srt-verified-conversion` | Convert explicit compatible WebVTT cues to SRT with semantic roundtrip. |
+| `local-audio-reference-sample-coverage-review` | Compare selected authorized reference PCM range at a fixed candidate offset. |
+| `local-video-frame-duration-summary-review` | Review actual adjacent-frame PTS dwell histogram and duration tails. |
+| `blender-camera-fixed-focal-reveal-study` | Animate a foreground panel revealing a fixed target with projected coverage proxy. |
+| `blender-leaf-shadow-sway-study` | Animate articulated foliage over a fixed receiver and measure real shadow drift. |
+| `blender-character-seated-reach-study` | Animate a stylized seated reach with measured hand path and fixed pelvis. |
 | `local-video-frame-accurate-shot-replace` | Replace an explicit interior frame interval with a separate silent shot and verify original decoded audio identity. |
 | `blender-character-foot-placement-study` | Animate a stylized leg placing its foot on bounded markers with evaluated contact. |
 | `blender-camera-tilt-reveal-study` | Animate fixed-position camera pitch to reveal a vertically separated subject. |
@@ -303,6 +310,13 @@ python -B -m unittest discover -s tests -p test_camera_tilt_reveal.py -v
 blender -b --factory-startup --disable-autoexec -t 2 --python-exit-code 2 -P skills/blender-falling-leaf-tumble-study/scripts/test_fall.py
 blender -b --factory-startup --disable-autoexec -t 2 --python-exit-code 2 -P skills/blender-character-foot-placement-study/tests/test_foot.py
 python -B -m unittest discover -s tests -p test_local_video_shot_replace.py -v
+python -B -m unittest discover -s tests -p test_square_metadata_fix.py -v
+python -B -m unittest discover -s skills/local-vtt-to-srt-verified-conversion/scripts -v
+python -B -m unittest discover -s skills/local-audio-reference-sample-coverage-review/tests -v
+python -B -m unittest discover -s skills/local-video-frame-duration-summary-review/tests -v
+python -B -m unittest discover -s tests -p test_fixed_focal_reveal.py -v
+blender -b --factory-startup --disable-autoexec -t 2 --python-exit-code 2 -P skills/blender-leaf-shadow-sway-study/scripts/test_shadow.py
+blender -b --factory-startup --disable-autoexec -t 2 --python-exit-code 2 -P skills/blender-character-seated-reach-study/tests/test_seated.py
 python -B skills/public-release-check/scripts/github_public_guard.py .
 ```
 

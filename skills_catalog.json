@@ -1,5 +1,5 @@
 {
-  "version": "1.32.0",
+  "version": "1.33.0",
   "public_skills": [
     {
       "name": "local-video-preflight",
@@ -904,6 +904,48 @@
     {
       "name": "local-video-frame-accurate-shot-replace",
       "description": "Replace an explicit interior frame interval with a separate silent shot and verify original decoded audio identity.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "local-h264-square-pixel-metadata-fix",
+      "description": "Repair explicit square-pixel H264 metadata and verify decoded audio and video samples.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "local-vtt-to-srt-verified-conversion",
+      "description": "Convert explicit compatible WebVTT cues to SRT with semantic roundtrip.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "local-audio-reference-sample-coverage-review",
+      "description": "Compare selected authorized reference PCM range at a fixed candidate offset.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "local-video-frame-duration-summary-review",
+      "description": "Review actual adjacent-frame PTS dwell histogram and duration tails.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "blender-camera-fixed-focal-reveal-study",
+      "description": "Animate a foreground panel revealing a fixed target with projected coverage proxy.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "blender-leaf-shadow-sway-study",
+      "description": "Animate articulated foliage over a fixed receiver and measure real shadow drift.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "blender-character-seated-reach-study",
+      "description": "Animate a stylized seated reach with measured hand path and fixed pelvis.",
       "tier": "public",
       "price_usd": 0
     }

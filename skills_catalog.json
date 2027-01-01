@@ -1,5 +1,5 @@
 {
-  "version": "1.31.0",
+  "version": "1.32.0",
   "public_skills": [
     {
       "name": "local-video-preflight",
@@ -898,6 +898,12 @@
     {
       "name": "blender-character-foot-placement-study",
       "description": "Animate a stylized leg placing its foot on bounded markers with evaluated contact.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "local-video-frame-accurate-shot-replace",
+      "description": "Replace an explicit interior frame interval with a separate silent shot and verify original decoded audio identity.",
       "tier": "public",
       "price_usd": 0
     }

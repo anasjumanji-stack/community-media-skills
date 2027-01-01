@@ -1,9 +1,10 @@
 # Local Video Quality Skills
 
-One hundred fifty original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow, OpenCV and Blender for the relevant production skills.
+One hundred fifty-one original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow, OpenCV and Blender for the relevant production skills.
 
 | Skill | Description |
 |---|---|
+| `local-video-frame-accurate-shot-replace` | Replace an explicit interior frame interval with a separate silent shot and verify original decoded audio identity. |
 | `blender-character-foot-placement-study` | Animate a stylized leg placing its foot on bounded markers with evaluated contact. |
 | `blender-camera-tilt-reveal-study` | Animate fixed-position camera pitch to reveal a vertically separated subject. |
 | `blender-falling-leaf-tumble-study` | Animate an authored falling leaf drift and rotation with checked floor contact. |
@@ -301,6 +302,7 @@ python -B -m unittest discover -s skills/local-frame-difference-heatmap-preview/
 python -B -m unittest discover -s tests -p test_camera_tilt_reveal.py -v
 blender -b --factory-startup --disable-autoexec -t 2 --python-exit-code 2 -P skills/blender-falling-leaf-tumble-study/scripts/test_fall.py
 blender -b --factory-startup --disable-autoexec -t 2 --python-exit-code 2 -P skills/blender-character-foot-placement-study/tests/test_foot.py
+python -B -m unittest discover -s tests -p test_local_video_shot_replace.py -v
 python -B skills/public-release-check/scripts/github_public_guard.py .
 ```
 

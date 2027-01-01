@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.mkv
+*.webm
+*.png
+*.jpg
+*.jpeg
+*.log
+.env
+.env.*
+

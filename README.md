@@ -1,2 +1,30 @@
-# community-media-skills
-Original, independently tested skills for media production, quality checks, and responsible community-tool evaluation.
+# Local Video Quality Skills
+
+Four original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library and existing FFmpeg/FFprobe binaries.
+
+| Skill | Description |
+|---|---|
+| `local-video-preflight` | Verify local streams, full decode, delivery profile, audio onset and optional reference-audio preservation. |
+| `scene-motion-audit` | Flag repeated frame samples, low-motion intervals and declared shot-boundary changes for human review. |
+| `scene-choreography` | Generate normalized anticipation/action/settle keys and inspect physical contacts before rendering. |
+| `public-release-check` | Screen a deliberately staged text-only public release for likely credentials and unsafe file kinds; manual review still required. |
+
+## Use
+
+Point an agent at the corresponding `SKILL.md` and follow its workflow. Media scripts accept explicit local files and emit structured JSON to standard output. They do not upload or edit media. Dependencies: Python 3.10+ and an existing FFmpeg/FFprobe installation with the needed demuxers and decoders. The media tools accept MP4/MOV containers and WAV/MP3 audio references only; forced demuxers, disabled external MOV references, explicit local protocols, and bounded reads limit accidental access. Run on trusted or isolated inputs; no parser or scanner is invulnerable.
+
+Run the offline synthetic suites:
+
+```bash
+python -B -m unittest discover -s tests -v
+python -B -m unittest discover -s skills/public-release-check/scripts -p test_guard.py -v
+python -B -m unittest discover -s skills/scene-choreography/scripts -p test_plan_motion.py -v
+python -B skills/public-release-check/scripts/github_public_guard.py .
+```
+
+All test media is synthesized in temporary directories; no real media, model checkpoints or account information are included.
+
+A technical pass does not authorize publication. Motion statistics cannot establish authorship, real internal action, copyright status or visual quality. Always review the actual final media and relevant source permissions.
+
+See [community tool references](COMMUNITY_REFERENCES.md) for ideas and official links. These projects are neither vendored nor installed by this collection.
+

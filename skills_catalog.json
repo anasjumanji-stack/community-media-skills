@@ -1,0 +1,29 @@
+{
+  "version": "1.0.0",
+  "public_skills": [
+    {
+      "name": "local-video-preflight",
+      "description": "Verify a local rendered MP4's streams, duration, frame rate, full decode, audio onset, and optional reference-audio preservation before a human release review.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "scene-motion-audit",
+      "description": "Sample local video artwork to flag low-motion stretches, repeated pixels, and weak declared shot transitions for manual visual review.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "public-release-check",
+      "description": "Screen a staged text-only public release for likely credentials, private paths, and unsafe file kinds.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "scene-choreography",
+      "description": "Generate bounded timing keys for anticipation, action and settling in an original animation.",
+      "tier": "public",
+      "price_usd": 0
+    }
+  ]
+}

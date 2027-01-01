@@ -1,5 +1,5 @@
 {
-  "version": "1.11.0",
+  "version": "1.12.0",
   "public_skills": [
     {
       "name": "local-video-preflight",
@@ -280,6 +280,48 @@
     {
       "name": "blender-rain-drop-study",
       "description": "Create original bounded keyframed falling droplets, impact contact and expanding rings/splash beads in a new synthetic Blender scene.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "srt-from-reviewed-cues",
+      "description": "Generate UTF-8 SRT from supplied already-reviewed cue text and exact nonoverlapping timing, without translation or transcription.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "blender-cloth-sway-study",
+      "description": "Author new original animated fabric using deterministic shape-key sway and a fixed edge; not physics simulation.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "arabic-overlay-layout-study",
+      "description": "Render explicit authorized Arabic-script RTL text with local RAQM shaping into a bounded transparent preview for visual review.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "blender-depth-fog-study",
+      "description": "Test material-based distance haze against tiny synthetic clear-control renders; not volumetric light transport.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "blender-soil-crack-study",
+      "description": "Author two original matched synthetic soil meshes with keyframed narrow opening; not geologic simulation.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "blender-plant-growth-study",
+      "description": "Author original synthetic seed opening, stem emergence and leaf unfolding as geometry and shape-key animation.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "local-frame-sharpness-review",
+      "description": "Measure sampled local decoded video grayscale edge proxies at a controlled scale; no sharpness certification or editing.",
       "tier": "public",
       "price_usd": 0
     }

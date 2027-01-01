@@ -1,6 +1,6 @@
 # Local Video Quality Skills
 
-Forty-seven original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow, OpenCV and Blender for the relevant production skills.
+Fifty-four original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow, OpenCV and Blender for the relevant production skills.
 
 | Skill | Description |
 |---|---|
@@ -50,6 +50,13 @@ Forty-seven original reusable agent skills for local media QA. No external model
 | `blender-expression-blink-study` | Build and verify original stylized blink and expression shape-key poses. |
 | `blender-articulated-walk-study` | Prototype grounded alternating steps using articulated root/leg keyframes. |
 | `blender-rain-drop-study` | Prototype falling drops, surface contact, rings and splash keyframes. |
+| `srt-from-reviewed-cues` | Generate valid UTF-8 SRT from explicitly reviewed text and timing. |
+| `blender-cloth-sway-study` | Author original fabric shape-key deformation with a fixed edge. |
+| `arabic-overlay-layout-study` | Render explicit Arabic RTL text using a local authorized font and RAQM shaping. |
+| `blender-depth-fog-study` | Test distance-based material haze against clear synthetic renders. |
+| `blender-soil-crack-study` | Prototype keyframed matched soil-mesh separation with a fixed camera. |
+| `blender-plant-growth-study` | Prototype actual seed opening, stem emergence and leaf unfolding. |
+| `local-frame-sharpness-review` | Sample controlled grayscale edge proxies from actual video frames. |
 | `public-release-check` | Screen a deliberately staged text-only public release for likely credentials and unsafe file kinds; manual review still required. |
 
 ## Use
@@ -96,6 +103,13 @@ blender -b --factory-startup -t 2 --python-exit-code 2 -P skills/blender-articul
 python -B -m unittest discover -s skills/blender-rain-drop-study/tests -p test_math.py -v
 blender -b --factory-startup -t 2 --python-exit-code 2 -P skills/blender-rain-drop-study/tests/test_blender.py
 blender -b --factory-startup -t 2 --python-exit-code 2 -P skills/blender-rain-drop-study/tests/test_render.py
+blender -b -t 2 --python-exit-code 1 -P skills/blender-cloth-sway-study/tests/test_cloth.py
+python -B -m unittest discover -s skills/arabic-overlay-layout-study/scripts -p test_preview.py -v
+python -B -m unittest discover -s skills/blender-soil-crack-study/tests -p test_math.py -v
+blender -b --factory-startup -t 2 --python-exit-code 2 -P skills/blender-soil-crack-study/tests/test_blender.py
+blender -b --factory-startup -t 2 --python-exit-code 2 -P skills/blender-soil-crack-study/tests/test_render.py
+blender -b --factory-startup -t 2 --python-exit-code 2 -P skills/blender-plant-growth-study/scripts/test_growth.py
+python -B -m unittest discover -s skills/local-frame-sharpness-review/tests -v
 python -B skills/public-release-check/scripts/github_public_guard.py .
 ```
 

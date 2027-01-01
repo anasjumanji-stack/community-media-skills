@@ -1,5 +1,5 @@
 {
-  "version": "1.4.0",
+  "version": "1.5.0",
   "public_skills": [
     {
       "name": "local-video-preflight",
@@ -70,6 +70,18 @@
     {
       "name": "qr-reel-frame-check",
       "description": "Independently decode QR in three final video frames and compare every payload against one supplied HTTPS URL; no publication or network verification.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "verse-range-overlap-review",
+      "description": "Find overlapping numbered passage ranges across independent pairs, mismatched Q/A ranges, missing partners and unresolved references.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "safe-area-layout-review",
+      "description": "Review explicit per-shot overlay rectangle geometry for crop, overlap and safe-region boundaries; not actual footage or legibility.",
       "tier": "public",
       "price_usd": 0
     }

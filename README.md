@@ -1,6 +1,6 @@
 # Local Video Quality Skills
 
-Twelve original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow and OpenCV.
+Fourteen original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow and OpenCV.
 
 | Skill | Description |
 |---|---|
@@ -15,6 +15,8 @@ Twelve original reusable agent skills for local media QA. No external model, acc
 | `release-evidence-check` | Check separately recorded rights, QA, authorization and publication evidence without verifying underlying claims. |
 | `relative-age-metrics-comparison` | Compare matched-age observations; preserve missing metrics and avoid causal claims. |
 | `qr-reel-frame-check` | Decode the exact expected QR payload independently at three final MP4 frame times. |
+| `verse-range-overlap-review` | Review declared numbered ranges for independent-pair overlap and mismatched paired references. |
+| `safe-area-layout-review` | Check supplied overlay rectangle geometry, crop, safe boundaries and overlaps. |
 | `public-release-check` | Screen a deliberately staged text-only public release for likely credentials and unsafe file kinds; manual review still required. |
 
 ## Use
@@ -32,6 +34,7 @@ python -B -m unittest discover -s skills/community-idea-review/scripts -p test_c
 python -B -m unittest discover -s skills/image-improvement-comparison/scripts -p test_compare.py -v
 python -B -m unittest discover -s skills/relative-age-metrics-comparison/scripts -p test_compare.py -v
 python -B -m unittest discover -s skills/qr-reel-frame-check/tests -v
+python -B -m unittest discover -s skills/safe-area-layout-review/tests -v
 python -B skills/public-release-check/scripts/github_public_guard.py .
 ```
 

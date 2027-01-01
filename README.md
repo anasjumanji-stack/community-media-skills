@@ -1,9 +1,13 @@
 # Local Video Quality Skills
 
-One hundred eight original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow, OpenCV and Blender for the relevant production skills.
+One hundred twelve original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow, OpenCV and Blender for the relevant production skills.
 
 | Skill | Description |
 |---|---|
+| `blender-paper-fold-motion-study` | Animate a connected three-panel sheet with stationary shared creases. |
+| `blender-water-rise-mark-study` | Animate an illustrative waterline rising across fixed markers. |
+| `blender-jumping-character-blocking-study` | Animate crouch, launch, airborne pose and landing with foot-contact checks. |
+| `blender-telescoping-arm-study` | Animate nested segments with fixed base and checked minimum overlap. |
 | `local-audio-envelope-continuity-review` | Review declared adjacent active-window RMS envelope jumps. |
 | `local-audio-sample-dropout-review` | Review exact-zero sample runs outside declared intentional silence. |
 | `blender-sliding-panel-motion-study` | Animate a constrained sliding panel with evaluated rail and stop checks. |
@@ -217,6 +221,10 @@ python -B -m unittest discover -s skills/local-audio-envelope-continuity-review/
 python -B -m unittest discover -s skills/local-audio-sample-dropout-review/tests -v
 python -B -m unittest discover -s tests -p test_sliding_panel.py -v
 python -B -m unittest discover -s tests -p test_animated_shadow.py -v
+blender -b --factory-startup --disable-autoexec -t 2 --python-exit-code 2 -P skills/blender-paper-fold-motion-study/scripts/test_fold.py
+blender -b --factory-startup --disable-autoexec -t 2 --python-exit-code 2 -P skills/blender-water-rise-mark-study/scripts/test_rise.py
+blender -b --factory-startup --disable-autoexec -t 2 --python-exit-code 2 -P skills/blender-jumping-character-blocking-study/tests/test_jump.py
+blender -b --factory-startup --disable-autoexec -t 2 --python-exit-code 2 -P skills/blender-telescoping-arm-study/tests/test_telescope.py
 python -B skills/public-release-check/scripts/github_public_guard.py .
 ```
 

@@ -1,5 +1,5 @@
 {
-  "version": "1.23.0",
+  "version": "1.24.0",
   "public_skills": [
     {
       "name": "local-video-preflight",
@@ -646,6 +646,30 @@
     {
       "name": "blender-animated-shadow-study",
       "description": "Animate a moving blocker under fixed light and camera with sampled shadow movement.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "blender-paper-fold-motion-study",
+      "description": "Animate a connected three-panel sheet with stationary shared creases.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "blender-water-rise-mark-study",
+      "description": "Animate an illustrative waterline rising across fixed markers.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "blender-jumping-character-blocking-study",
+      "description": "Animate crouch, launch, airborne pose and landing with foot-contact checks.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "blender-telescoping-arm-study",
+      "description": "Animate nested segments with fixed base and checked minimum overlap.",
       "tier": "public",
       "price_usd": 0
     }

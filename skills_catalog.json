@@ -1,5 +1,5 @@
 {
-  "version": "1.17.0",
+  "version": "1.18.0",
   "public_skills": [
     {
       "name": "local-video-preflight",
@@ -448,6 +448,54 @@
     {
       "name": "local-frame-color-saturation-review",
       "description": "Measure sampled saturation quantiles and fraction exceeding a declared threshold.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "audio-channel-balance-review",
+      "description": "Measure relative per-window PCM channel RMS and peak imbalance.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "local-audio-dc-offset-review",
+      "description": "Review local DC bias and signed rail influence in PCM WAV windows.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "blender-hinged-door-motion-study",
+      "description": "Animate a hinged slab and verify stationary hinge and closure.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "blender-leaf-unfurl-study",
+      "description": "Animate segmented leaf unfolding with verified hinge and length continuity.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "blender-water-drop-surface-contact-study",
+      "description": "Animate synthetic droplet flattening, rebound and spreading contact ring.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "blender-object-stack-settle-study",
+      "description": "Animate original objects settling with checked floor and stack spacing.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "blender-bouncing-object-study",
+      "description": "Create bounded bouncing object timing with contact and squash/stretch.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "blender-curved-camera-orbit-study",
+      "description": "Create smooth curved camera orbit with measured look direction and radius.",
       "tier": "public",
       "price_usd": 0
     }

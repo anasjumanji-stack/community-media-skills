@@ -1,9 +1,17 @@
 # Local Video Quality Skills
 
-Seventy-five original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow, OpenCV and Blender for the relevant production skills.
+Eighty-three original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow, OpenCV and Blender for the relevant production skills.
 
 | Skill | Description |
 |---|---|
+| `audio-channel-balance-review` | Measure relative per-window PCM channel RMS and peak imbalance. |
+| `local-audio-dc-offset-review` | Review local DC bias and signed rail influence in PCM WAV windows. |
+| `blender-hinged-door-motion-study` | Animate a hinged slab and verify stationary hinge and closure. |
+| `blender-leaf-unfurl-study` | Animate segmented leaf unfolding with verified hinge and length continuity. |
+| `blender-water-drop-surface-contact-study` | Animate synthetic droplet flattening, rebound and spreading contact ring. |
+| `blender-object-stack-settle-study` | Animate original objects settling with checked floor and stack spacing. |
+| `blender-bouncing-object-study` | Create bounded bouncing object timing with contact and squash/stretch. |
+| `blender-curved-camera-orbit-study` | Create smooth curved camera orbit with measured look direction and radius. |
 | `local-decoded-media-equivalence-review` | Compare full decoded canonical stream digests after metadata-only remux. |
 | `subtitle-shot-boundary-review` | Check declared caption crossings and near edges at shot cuts. |
 | `subtitle-caption-density-review` | Measure occupied caption fraction and rapid cue onset runs within declared segments. |
@@ -151,6 +159,14 @@ python -B -m unittest discover -s skills/subtitle-shot-boundary-review/scripts -
 python -B -m unittest discover -s skills/subtitle-caption-density-review/scripts -v
 python -B -m unittest discover -s skills/local-frame-dynamic-range-review/tests -v
 python -B -m unittest discover -s skills/local-frame-color-saturation-review/tests -v
+python -B -m unittest discover -s skills/audio-channel-balance-review/tests -v
+python -B -m unittest discover -s skills/local-audio-dc-offset-review/tests -v
+python -B -m unittest discover -s tests -p test_hinged_door.py -v
+python -B -m unittest discover -s tests -p test_leaf_unfurl.py -v
+blender -b --factory-startup --disable-autoexec -t 2 --python-exit-code 2 -P skills/blender-water-drop-surface-contact-study/scripts/test_contact.py
+blender -b --factory-startup --disable-autoexec -t 2 --python-exit-code 2 -P skills/blender-object-stack-settle-study/scripts/test_stack.py
+blender -b --factory-startup --disable-autoexec -t 2 --python-exit-code 2 -P skills/blender-bouncing-object-study/tests/test_bounce.py
+blender -b --factory-startup --disable-autoexec -t 2 --python-exit-code 2 -P skills/blender-curved-camera-orbit-study/tests/test_orbit.py
 python -B skills/public-release-check/scripts/github_public_guard.py .
 ```
 

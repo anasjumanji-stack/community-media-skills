@@ -1,5 +1,5 @@
 {
-  "version": "1.20.0",
+  "version": "1.21.0",
   "public_skills": [
     {
       "name": "local-video-preflight",
@@ -568,6 +568,36 @@
     {
       "name": "blender-ribbon-follow-study",
       "description": "Animate a connected ribbon with visible delayed motion and checked seam continuity.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "caption-timecode-roundtrip-review",
+      "description": "Check integer milliseconds and canonical SRT timecode roundtrip.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "subtitle-safe-linebreak-review",
+      "description": "Check measured word widths and explicitly specified line breaks against safe width.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "local-frame-brightness-balance-review",
+      "description": "Compare median luminance of two declared regions within sampled frames.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "local-audio-crest-factor-review",
+      "description": "Measure per-window PCM peak-to-RMS ratio with explicit thresholds.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "blender-camera-rack-focus-study",
+      "description": "Animate stationary camera focus distance between fixed marked targets.",
       "tier": "public",
       "price_usd": 0
     }

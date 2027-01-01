@@ -1,9 +1,14 @@
 # Local Video Quality Skills
 
-Ninety-five original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow, OpenCV and Blender for the relevant production skills.
+One hundred original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow, OpenCV and Blender for the relevant production skills.
 
 | Skill | Description |
 |---|---|
+| `caption-timecode-roundtrip-review` | Check integer milliseconds and canonical SRT timecode roundtrip. |
+| `subtitle-safe-linebreak-review` | Check measured word widths and explicitly specified line breaks against safe width. |
+| `local-frame-brightness-balance-review` | Compare median luminance of two declared regions within sampled frames. |
+| `local-audio-crest-factor-review` | Measure per-window PCM peak-to-RMS ratio with explicit thresholds. |
+| `blender-camera-rack-focus-study` | Animate stationary camera focus distance between fixed marked targets. |
 | `blender-stone-tumble-study` | Animate successive irregular stone floor pivots with measured contact. |
 | `blender-ribbon-follow-study` | Animate a connected ribbon with visible delayed motion and checked seam continuity. |
 | `local-audio-transient-spacing-review` | Review peak-window onset spacing with explicit hysteresis and minimum spacing. |
@@ -191,6 +196,11 @@ blender -b --factory-startup --disable-autoexec -t 2 --python-exit-code 2 -P ski
 blender -b --factory-startup --disable-autoexec -t 2 --python-exit-code 2 -P skills/blender-gear-mesh-ratio-study/tests/test_gears.py
 blender -b --factory-startup --disable-autoexec -t 2 --python-exit-code 2 -P skills/blender-stone-tumble-study/scripts/test_tumble.py
 blender -b --factory-startup --disable-autoexec -t 2 --python-exit-code 2 -P skills/blender-ribbon-follow-study/scripts/test_ribbon.py
+python -B -m unittest discover -s skills/caption-timecode-roundtrip-review/scripts -v
+python -B -m unittest discover -s skills/subtitle-safe-linebreak-review/scripts -v
+python -B -m unittest discover -s skills/local-frame-brightness-balance-review/tests -v
+python -B -m unittest discover -s skills/local-audio-crest-factor-review/tests -v
+python -B -m unittest discover -s tests -p test_rack_focus.py -v
 python -B skills/public-release-check/scripts/github_public_guard.py .
 ```
 

@@ -1,6 +1,6 @@
 # Local Video Quality Skills
 
-Nine original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow.
+Eleven original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow.
 
 | Skill | Description |
 |---|---|
@@ -12,6 +12,8 @@ Nine original reusable agent skills for local media QA. No external model, accou
 | `community-idea-review` | Normalize explicit public GitHub links into a deduplicated review queue. |
 | `render-queue-verifier` | Verify local manifest and output integrity, resume candidates and duplicate claims; never infer publication. |
 | `image-improvement-comparison` | Compare before/after stills with measured dimensions and bounded visual difference proxies. |
+| `release-evidence-check` | Check separately recorded rights, QA, authorization and publication evidence without verifying underlying claims. |
+| `relative-age-metrics-comparison` | Compare matched-age observations; preserve missing metrics and avoid causal claims. |
 | `public-release-check` | Screen a deliberately staged text-only public release for likely credentials and unsafe file kinds; manual review still required. |
 
 ## Use
@@ -27,6 +29,7 @@ python -B -m unittest discover -s skills/scene-choreography/scripts -p test_plan
 python -B -m unittest discover -s skills/asset-duplicate-review/scripts -p test_review.py -v
 python -B -m unittest discover -s skills/community-idea-review/scripts -p test_catalog.py -v
 python -B -m unittest discover -s skills/image-improvement-comparison/scripts -p test_compare.py -v
+python -B -m unittest discover -s skills/relative-age-metrics-comparison/scripts -p test_compare.py -v
 python -B skills/public-release-check/scripts/github_public_guard.py .
 ```
 

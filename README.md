@@ -1,9 +1,12 @@
 # Local Video Quality Skills
 
-One hundred twelve original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow, OpenCV and Blender for the relevant production skills.
+One hundred fifteen original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow, OpenCV and Blender for the relevant production skills.
 
 | Skill | Description |
 |---|---|
+| `local-video-timeline-equivalence-review` | Compare paired decoded video timestamps and durations after an edit. |
+| `subtitle-punctuation-break-plan-review` | Review ordered opaque token boundaries against explicit line-break preferences. |
+| `caption-cue-hold-after-speech-review` | Compare matched reviewed speech-end and caption-end times. |
 | `blender-paper-fold-motion-study` | Animate a connected three-panel sheet with stationary shared creases. |
 | `blender-water-rise-mark-study` | Animate an illustrative waterline rising across fixed markers. |
 | `blender-jumping-character-blocking-study` | Animate crouch, launch, airborne pose and landing with foot-contact checks. |
@@ -225,6 +228,9 @@ blender -b --factory-startup --disable-autoexec -t 2 --python-exit-code 2 -P ski
 blender -b --factory-startup --disable-autoexec -t 2 --python-exit-code 2 -P skills/blender-water-rise-mark-study/scripts/test_rise.py
 blender -b --factory-startup --disable-autoexec -t 2 --python-exit-code 2 -P skills/blender-jumping-character-blocking-study/tests/test_jump.py
 blender -b --factory-startup --disable-autoexec -t 2 --python-exit-code 2 -P skills/blender-telescoping-arm-study/tests/test_telescope.py
+python -B -m unittest discover -s skills/subtitle-punctuation-break-plan-review/scripts -v
+python -B -m unittest discover -s skills/caption-cue-hold-after-speech-review/scripts -v
+python -B -m unittest discover -s tests -p test_local_video_timeline_equivalence.py -v
 python -B skills/public-release-check/scripts/github_public_guard.py .
 ```
 

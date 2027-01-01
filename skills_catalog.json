@@ -1,5 +1,5 @@
 {
-  "version": "1.24.0",
+  "version": "1.25.0",
   "public_skills": [
     {
       "name": "local-video-preflight",
@@ -670,6 +670,24 @@
     {
       "name": "blender-telescoping-arm-study",
       "description": "Animate nested segments with fixed base and checked minimum overlap.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "local-video-timeline-equivalence-review",
+      "description": "Compare paired decoded video timestamps and durations after an edit.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "subtitle-punctuation-break-plan-review",
+      "description": "Review ordered opaque token boundaries against explicit line-break preferences.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "caption-cue-hold-after-speech-review",
+      "description": "Compare matched reviewed speech-end and caption-end times.",
       "tier": "public",
       "price_usd": 0
     }

@@ -1,5 +1,5 @@
 {
-  "version": "1.18.0",
+  "version": "1.19.0",
   "public_skills": [
     {
       "name": "local-video-preflight",
@@ -496,6 +496,42 @@
     {
       "name": "blender-curved-camera-orbit-study",
       "description": "Create smooth curved camera orbit with measured look direction and radius.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "subtitle-cue-pause-review",
+      "description": "Check declared speech spans for long gaps in caption coverage.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "multilingual-caption-index-review",
+      "description": "Review stable cue IDs and explicitly declared translation-review states.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "local-frame-edge-density-review",
+      "description": "Measure finite-difference edge coverage in bounded sampled frame regions.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "local-frame-color-palette-review",
+      "description": "Measure decoded sample color proportions relative to an explicit palette.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "blender-parallax-layer-motion-study",
+      "description": "Animate independent depth layers and verify projected relative displacement.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "blender-light-sweep-study",
+      "description": "Animate a moving light with fixed camera and measured light differences.",
       "tier": "public",
       "price_usd": 0
     }

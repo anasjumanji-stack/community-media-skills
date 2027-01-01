@@ -1,9 +1,15 @@
 # Local Video Quality Skills
 
-Eighty-three original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow, OpenCV and Blender for the relevant production skills.
+Eighty-nine original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow, OpenCV and Blender for the relevant production skills.
 
 | Skill | Description |
 |---|---|
+| `subtitle-cue-pause-review` | Check declared speech spans for long gaps in caption coverage. |
+| `multilingual-caption-index-review` | Review stable cue IDs and explicitly declared translation-review states. |
+| `local-frame-edge-density-review` | Measure finite-difference edge coverage in bounded sampled frame regions. |
+| `local-frame-color-palette-review` | Measure decoded sample color proportions relative to an explicit palette. |
+| `blender-parallax-layer-motion-study` | Animate independent depth layers and verify projected relative displacement. |
+| `blender-light-sweep-study` | Animate a moving light with fixed camera and measured light differences. |
 | `audio-channel-balance-review` | Measure relative per-window PCM channel RMS and peak imbalance. |
 | `local-audio-dc-offset-review` | Review local DC bias and signed rail influence in PCM WAV windows. |
 | `blender-hinged-door-motion-study` | Animate a hinged slab and verify stationary hinge and closure. |
@@ -167,6 +173,12 @@ blender -b --factory-startup --disable-autoexec -t 2 --python-exit-code 2 -P ski
 blender -b --factory-startup --disable-autoexec -t 2 --python-exit-code 2 -P skills/blender-object-stack-settle-study/scripts/test_stack.py
 blender -b --factory-startup --disable-autoexec -t 2 --python-exit-code 2 -P skills/blender-bouncing-object-study/tests/test_bounce.py
 blender -b --factory-startup --disable-autoexec -t 2 --python-exit-code 2 -P skills/blender-curved-camera-orbit-study/tests/test_orbit.py
+python -B -m unittest discover -s skills/subtitle-cue-pause-review/scripts -v
+python -B -m unittest discover -s skills/multilingual-caption-index-review/scripts -v
+python -B -m unittest discover -s skills/local-frame-edge-density-review/tests -v
+python -B -m unittest discover -s skills/local-frame-color-palette-review/tests -v
+python -B -m unittest discover -s tests -p test_parallax_layers.py -v
+python -B -m unittest discover -s tests -p test_light_sweep.py -v
 python -B skills/public-release-check/scripts/github_public_guard.py .
 ```
 

@@ -1,6 +1,6 @@
 # Local Video Quality Skills
 
-Thirty-five original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow, OpenCV and Blender for the relevant production skills.
+Forty-seven original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow, OpenCV and Blender for the relevant production skills.
 
 | Skill | Description |
 |---|---|
@@ -38,6 +38,18 @@ Thirty-five original reusable agent skills for local media QA. No external model
 | `organic-surface-material-presets` | Build original Blender matte procedural bark, stone, soil and clay materials with optional explicit assignment. |
 | `local-contact-sheet-maker` | Decode and label selected actual local MP4 frames for sampled inspection. |
 | `cinematic-lighting-rig` | Create an explicit original Blender three-point light rig and compare small synthetic renders. |
+| `frame-luminance-jump-review` | Screen explicit sampled whole-frame luma for jumps, reversals and missing coverage. |
+| `media-delivery-profile-builder` | Compute declarative media delivery geometry, rate and nominal payload size. |
+| `blender-safe-scene-profile` | Create a new synthetic Blender scene and verify requested settings. |
+| `blender-camera-dolly-builder` | Build eased perspective camera motion in a fresh synthetic Blender test scene. |
+| `procedural-grass-wind-study` | Author original internally deforming grass blades with stable root geometry. |
+| `procedural-water-ripple-study` | Animate original radial water mesh displacement with fixed rim. |
+| `video-frame-cadence-review` | Inspect actual decoded frame presentation timestamp cadence. |
+| `scene-depth-layer-review` | Review declared scene depth layers, overlaps and independent action. |
+| `blender-object-handoff-study` | Rehearse and verify synthetic parcel-transfer keyframes and proxy contact. |
+| `blender-expression-blink-study` | Build and verify original stylized blink and expression shape-key poses. |
+| `blender-articulated-walk-study` | Prototype grounded alternating steps using articulated root/leg keyframes. |
+| `blender-rain-drop-study` | Prototype falling drops, surface contact, rings and splash keyframes. |
 | `public-release-check` | Screen a deliberately staged text-only public release for likely credentials and unsafe file kinds; manual review still required. |
 
 ## Use
@@ -71,6 +83,19 @@ python -B -m unittest discover -s skills/shot-palette-planner/scripts -p test_pl
 blender -b -t 2 --python-exit-code 1 -P skills/organic-surface-material-presets/tests/test_materials.py
 python -B -m unittest discover -s skills/local-contact-sheet-maker/tests -v
 blender -b --factory-startup -t 2 --python-exit-code 2 -P skills/cinematic-lighting-rig/scripts/test_rig.py
+python -B -m unittest discover -s skills/media-delivery-profile-builder/scripts -p test_build.py -v
+blender -b --factory-startup -t 2 --python-exit-code 2 -P skills/blender-camera-dolly-builder/scripts/test_dolly.py
+blender -b -t 2 --python-exit-code 1 -P skills/procedural-grass-wind-study/tests/test_grass.py
+python -B -m unittest discover -s skills/procedural-water-ripple-study/tests -p test_math.py -v
+blender -b --factory-startup -t 2 --python-exit-code 2 -P skills/procedural-water-ripple-study/tests/test_blender.py
+blender -b --factory-startup -t 2 --python-exit-code 2 -P skills/procedural-water-ripple-study/tests/test_render.py
+python -B -m unittest discover -s skills/video-frame-cadence-review/tests -v
+python -B -m unittest discover -s skills/scene-depth-layer-review/scripts -p test_review.py -v
+blender -b -t 2 --python-exit-code 1 -P skills/blender-expression-blink-study/tests/test_expression.py
+blender -b --factory-startup -t 2 --python-exit-code 2 -P skills/blender-articulated-walk-study/scripts/test_walk.py
+python -B -m unittest discover -s skills/blender-rain-drop-study/tests -p test_math.py -v
+blender -b --factory-startup -t 2 --python-exit-code 2 -P skills/blender-rain-drop-study/tests/test_blender.py
+blender -b --factory-startup -t 2 --python-exit-code 2 -P skills/blender-rain-drop-study/tests/test_render.py
 python -B skills/public-release-check/scripts/github_public_guard.py .
 ```
 

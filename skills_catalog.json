@@ -1,5 +1,5 @@
 {
-  "version": "1.10.0",
+  "version": "1.11.0",
   "public_skills": [
     {
       "name": "local-video-preflight",
@@ -208,6 +208,78 @@
     {
       "name": "cinematic-lighting-rig",
       "description": "Author an explicit original key, fill and rim Blender lighting rig on a new synthetic scene and optionally compare tiny test renders.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "frame-luminance-jump-review",
+      "description": "Screen explicitly measured frame mean-luma changes and sampling gaps; not medical or flashing safety certification.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "media-delivery-profile-builder",
+      "description": "Compute a declared H.264/AAC MP4 delivery geometry and nominal size from explicit inputs; does not encode or guarantee platform acceptance.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "blender-safe-scene-profile",
+      "description": "Set and independently read back explicit Blender synthetic scene parameters in a new in-memory scene.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "blender-camera-dolly-builder",
+      "description": "Build original smooth perspective camera dolly keyframes tracking a fixed target in a fresh synthetic Blender scene.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "procedural-grass-wind-study",
+      "description": "Generate deterministic new tapered Blender grass geometry and internally animated wind deformation with fixed roots.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "procedural-water-ripple-study",
+      "description": "Create original animated Blender pond mesh displacement with a stationary shore; synthetic kinematic ripple study only.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "video-frame-cadence-review",
+      "description": "Review actual decoded MP4 presentation timestamps for interval deviations and missing or repeated timestamps without inferring motion.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "scene-depth-layer-review",
+      "description": "Review declared scene foreground/midground/background depths, overlaps and independent action labels without measuring actual footage.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "blender-object-handoff-study",
+      "description": "Create and verify bounded synthetic Blender primitive handoff keyframes and exact sampled proxy contacts.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "blender-expression-blink-study",
+      "description": "Create new original primitive cartoon face shape keys and timed blink and expression poses.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "blender-articulated-walk-study",
+      "description": "Build original articulated primitive leg, pelvis and ankle keyframes with sampled planted/swing contact checks.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "blender-rain-drop-study",
+      "description": "Create original bounded keyframed falling droplets, impact contact and expanding rings/splash beads in a new synthetic Blender scene.",
       "tier": "public",
       "price_usd": 0
     }

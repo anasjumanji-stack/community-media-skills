@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "public_skills": [
     {
       "name": "local-video-preflight",
@@ -22,6 +22,24 @@
     {
       "name": "scene-choreography",
       "description": "Generate bounded timing keys for anticipation, action and settling in an original animation.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "asset-duplicate-review",
+      "description": "Review exact and optional perceptual duplicates in an explicit authorized local asset list.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "subtitle-timing-audit",
+      "description": "Audit local SRT structure, readability heuristics, and exact alignment across caption tracks.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "community-idea-review",
+      "description": "Normalize and deduplicate explicit public project links for independent official review.",
       "tier": "public",
       "price_usd": 0
     }

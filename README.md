@@ -1,12 +1,15 @@
 # Local Video Quality Skills
 
-Four original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library and existing FFmpeg/FFprobe binaries.
+Seven original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library and existing FFmpeg/FFprobe binaries.
 
 | Skill | Description |
 |---|---|
 | `local-video-preflight` | Verify local streams, full decode, delivery profile, audio onset and optional reference-audio preservation. |
 | `scene-motion-audit` | Flag repeated frame samples, low-motion intervals and declared shot-boundary changes for human review. |
 | `scene-choreography` | Generate normalized anticipation/action/settle keys and inspect physical contacts before rendering. |
+| `asset-duplicate-review` | Compare an explicit list of authorized assets without modification; optional local visual hash review. |
+| `subtitle-timing-audit` | Check SRT structure, reading-time heuristics and cross-track timestamp alignment. |
+| `community-idea-review` | Normalize explicit public GitHub links into a deduplicated review queue. |
 | `public-release-check` | Screen a deliberately staged text-only public release for likely credentials and unsafe file kinds; manual review still required. |
 
 ## Use
@@ -19,6 +22,8 @@ Run the offline synthetic suites:
 python -B -m unittest discover -s tests -v
 python -B -m unittest discover -s skills/public-release-check/scripts -p test_guard.py -v
 python -B -m unittest discover -s skills/scene-choreography/scripts -p test_plan_motion.py -v
+python -B -m unittest discover -s skills/asset-duplicate-review/scripts -p test_review.py -v
+python -B -m unittest discover -s skills/community-idea-review/scripts -p test_catalog.py -v
 python -B skills/public-release-check/scripts/github_public_guard.py .
 ```
 

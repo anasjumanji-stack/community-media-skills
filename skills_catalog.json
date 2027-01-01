@@ -1,5 +1,5 @@
 {
-  "version": "1.30.0",
+  "version": "1.31.0",
   "public_skills": [
     {
       "name": "local-video-preflight",
@@ -862,6 +862,42 @@
     {
       "name": "blender-character-look-at-reaction-study",
       "description": "Animate independent toy head and eye reactions towards declared targets.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "local-srt-explicit-time-shift",
+      "description": "Shift approved SRT cues by exact explicit milliseconds with inverse verification.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "local-pcm-chunk-digest-compare",
+      "description": "Compare fixed local PCM chunks, exact sample bytes and first differing frame.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "local-frame-difference-heatmap-preview",
+      "description": "Create a no-clobber visual heatmap of explicitly paired frame differences.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "blender-camera-tilt-reveal-study",
+      "description": "Animate fixed-position camera pitch to reveal a vertically separated subject.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "blender-falling-leaf-tumble-study",
+      "description": "Animate an authored falling leaf drift and rotation with checked floor contact.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "blender-character-foot-placement-study",
+      "description": "Animate a stylized leg placing its foot on bounded markers with evaluated contact.",
       "tier": "public",
       "price_usd": 0
     }

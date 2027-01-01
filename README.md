@@ -1,9 +1,15 @@
 # Local Video Quality Skills
 
-One hundred forty-four original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow, OpenCV and Blender for the relevant production skills.
+One hundred fifty original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow, OpenCV and Blender for the relevant production skills.
 
 | Skill | Description |
 |---|---|
+| `blender-character-foot-placement-study` | Animate a stylized leg placing its foot on bounded markers with evaluated contact. |
+| `blender-camera-tilt-reveal-study` | Animate fixed-position camera pitch to reveal a vertically separated subject. |
+| `blender-falling-leaf-tumble-study` | Animate an authored falling leaf drift and rotation with checked floor contact. |
+| `local-srt-explicit-time-shift` | Shift approved SRT cues by exact explicit milliseconds with inverse verification. |
+| `local-pcm-chunk-digest-compare` | Compare fixed local PCM chunks, exact sample bytes and first differing frame. |
+| `local-frame-difference-heatmap-preview` | Create a no-clobber visual heatmap of explicitly paired frame differences. |
 | `blender-camera-pan-reveal-study` | Animate fixed-position camera yaw to reveal a separate subject. |
 | `blender-seedling-wind-bend-study` | Animate an anchored stem bending with attached leaves and fixed roots. |
 | `blender-character-look-at-reaction-study` | Animate independent toy head and eye reactions towards declared targets. |
@@ -289,6 +295,12 @@ python -B -m unittest discover -s skills/local-frame-reference-patch-relative-re
 python -B -m unittest discover -s tests -p test_camera_pan_reveal.py -v
 blender -b --factory-startup --disable-autoexec -t 2 --python-exit-code 2 -P skills/blender-seedling-wind-bend-study/scripts/test_bend.py
 blender -b --factory-startup --disable-autoexec -t 2 --python-exit-code 2 -P skills/blender-character-look-at-reaction-study/tests/test_look.py
+python -B -m unittest discover -s skills/local-srt-explicit-time-shift/scripts -v
+python -B -m unittest discover -s skills/local-pcm-chunk-digest-compare/tests -v
+python -B -m unittest discover -s skills/local-frame-difference-heatmap-preview/tests -v
+python -B -m unittest discover -s tests -p test_camera_tilt_reveal.py -v
+blender -b --factory-startup --disable-autoexec -t 2 --python-exit-code 2 -P skills/blender-falling-leaf-tumble-study/scripts/test_fall.py
+blender -b --factory-startup --disable-autoexec -t 2 --python-exit-code 2 -P skills/blender-character-foot-placement-study/tests/test_foot.py
 python -B skills/public-release-check/scripts/github_public_guard.py .
 ```
 

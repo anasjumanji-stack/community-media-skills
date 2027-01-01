@@ -1,9 +1,15 @@
 # Local Video Quality Skills
 
-Eighty-nine original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow, OpenCV and Blender for the relevant production skills.
+Ninety-five original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow, OpenCV and Blender for the relevant production skills.
 
 | Skill | Description |
 |---|---|
+| `blender-stone-tumble-study` | Animate successive irregular stone floor pivots with measured contact. |
+| `blender-ribbon-follow-study` | Animate a connected ribbon with visible delayed motion and checked seam continuity. |
+| `local-audio-transient-spacing-review` | Review peak-window onset spacing with explicit hysteresis and minimum spacing. |
+| `local-audio-stereo-correlation-review` | Measure windowed zero-lag stereo correlation with quiet and constant handling. |
+| `blender-spring-compression-study` | Animate a procedural spring with fixed base and measured compression and stretch. |
+| `blender-gear-mesh-ratio-study` | Animate two stylized gears with fixed centers and explicit signed rotation ratio. |
 | `subtitle-cue-pause-review` | Check declared speech spans for long gaps in caption coverage. |
 | `multilingual-caption-index-review` | Review stable cue IDs and explicitly declared translation-review states. |
 | `local-frame-edge-density-review` | Measure finite-difference edge coverage in bounded sampled frame regions. |
@@ -179,6 +185,12 @@ python -B -m unittest discover -s skills/local-frame-edge-density-review/tests -
 python -B -m unittest discover -s skills/local-frame-color-palette-review/tests -v
 python -B -m unittest discover -s tests -p test_parallax_layers.py -v
 python -B -m unittest discover -s tests -p test_light_sweep.py -v
+python -B -m unittest discover -s skills/local-audio-transient-spacing-review/tests -v
+python -B -m unittest discover -s skills/local-audio-stereo-correlation-review/tests -v
+blender -b --factory-startup --disable-autoexec -t 2 --python-exit-code 2 -P skills/blender-spring-compression-study/tests/test_spring.py
+blender -b --factory-startup --disable-autoexec -t 2 --python-exit-code 2 -P skills/blender-gear-mesh-ratio-study/tests/test_gears.py
+blender -b --factory-startup --disable-autoexec -t 2 --python-exit-code 2 -P skills/blender-stone-tumble-study/scripts/test_tumble.py
+blender -b --factory-startup --disable-autoexec -t 2 --python-exit-code 2 -P skills/blender-ribbon-follow-study/scripts/test_ribbon.py
 python -B skills/public-release-check/scripts/github_public_guard.py .
 ```
 

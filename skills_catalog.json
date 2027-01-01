@@ -1,5 +1,5 @@
 {
-  "version": "1.19.0",
+  "version": "1.20.0",
   "public_skills": [
     {
       "name": "local-video-preflight",
@@ -532,6 +532,42 @@
     {
       "name": "blender-light-sweep-study",
       "description": "Animate a moving light with fixed camera and measured light differences.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "local-audio-transient-spacing-review",
+      "description": "Review peak-window onset spacing with explicit hysteresis and minimum spacing.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "local-audio-stereo-correlation-review",
+      "description": "Measure windowed zero-lag stereo correlation with quiet and constant handling.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "blender-spring-compression-study",
+      "description": "Animate a procedural spring with fixed base and measured compression and stretch.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "blender-gear-mesh-ratio-study",
+      "description": "Animate two stylized gears with fixed centers and explicit signed rotation ratio.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "blender-stone-tumble-study",
+      "description": "Animate successive irregular stone floor pivots with measured contact.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "blender-ribbon-follow-study",
+      "description": "Animate a connected ribbon with visible delayed motion and checked seam continuity.",
       "tier": "public",
       "price_usd": 0
     }

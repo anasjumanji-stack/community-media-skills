@@ -1,5 +1,5 @@
 {
-  "version": "1.25.0",
+  "version": "1.26.0",
   "public_skills": [
     {
       "name": "local-video-preflight",
@@ -688,6 +688,42 @@
     {
       "name": "caption-cue-hold-after-speech-review",
       "description": "Compare matched reviewed speech-end and caption-end times.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "local-audio-peak-headroom-window-review",
+      "description": "Review discrete sample-peak headroom per channel and local window.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "local-audio-channel-delay-screen",
+      "description": "Screen bounded cross-channel delay candidates and ambiguous correlation maxima.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "local-frame-region-occlusion-review",
+      "description": "Measure visible fraction of an explicitly expected swatch within a region.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "local-frame-transition-flash-review",
+      "description": "Screen close timestamp pixel luminance threshold crossings without safety certification.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "blender-camera-follow-target-study",
+      "description": "Animate a moving target and following camera with measured screen margins.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "blender-lantern-light-flicker-study",
+      "description": "Author bounded lantern light variation with measured luminance changes.",
       "tier": "public",
       "price_usd": 0
     }

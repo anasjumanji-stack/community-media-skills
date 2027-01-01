@@ -1,9 +1,15 @@
 # Local Video Quality Skills
 
-One hundred fifteen original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow, OpenCV and Blender for the relevant production skills.
+One hundred twenty-one original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow, OpenCV and Blender for the relevant production skills.
 
 | Skill | Description |
 |---|---|
+| `blender-camera-follow-target-study` | Animate a moving target and following camera with measured screen margins. |
+| `blender-lantern-light-flicker-study` | Author bounded lantern light variation with measured luminance changes. |
+| `local-audio-peak-headroom-window-review` | Review discrete sample-peak headroom per channel and local window. |
+| `local-audio-channel-delay-screen` | Screen bounded cross-channel delay candidates and ambiguous correlation maxima. |
+| `local-frame-region-occlusion-review` | Measure visible fraction of an explicitly expected swatch within a region. |
+| `local-frame-transition-flash-review` | Screen close timestamp pixel luminance threshold crossings without safety certification. |
 | `local-video-timeline-equivalence-review` | Compare paired decoded video timestamps and durations after an edit. |
 | `subtitle-punctuation-break-plan-review` | Review ordered opaque token boundaries against explicit line-break preferences. |
 | `caption-cue-hold-after-speech-review` | Compare matched reviewed speech-end and caption-end times. |
@@ -231,6 +237,12 @@ blender -b --factory-startup --disable-autoexec -t 2 --python-exit-code 2 -P ski
 python -B -m unittest discover -s skills/subtitle-punctuation-break-plan-review/scripts -v
 python -B -m unittest discover -s skills/caption-cue-hold-after-speech-review/scripts -v
 python -B -m unittest discover -s tests -p test_local_video_timeline_equivalence.py -v
+python -B -m unittest discover -s skills/local-audio-peak-headroom-window-review/tests -v
+python -B -m unittest discover -s skills/local-audio-channel-delay-screen/tests -v
+python -B -m unittest discover -s skills/local-frame-region-occlusion-review/tests -v
+python -B -m unittest discover -s skills/local-frame-transition-flash-review/tests -v
+python -B -m unittest discover -s tests -p test_camera_follow.py -v
+python -B -m unittest discover -s tests -p test_lantern_flicker.py -v
 python -B skills/public-release-check/scripts/github_public_guard.py .
 ```
 

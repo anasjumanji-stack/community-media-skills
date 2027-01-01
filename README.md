@@ -1,9 +1,13 @@
 # Local Video Quality Skills
 
-One hundred original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow, OpenCV and Blender for the relevant production skills.
+One hundred four original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow, OpenCV and Blender for the relevant production skills.
 
 | Skill | Description |
 |---|---|
+| `subtitle-safe-word-highlight-plan` | Review explicit token activation windows and detect overlapping or missing highlights. |
+| `caption-gap-classification-review` | Review full caption-free gap coverage and explicit manually reviewed classifications. |
+| `local-frame-pixel-artifact-grid-review` | Compare declared grid-boundary finite differences with neighboring interior candidates. |
+| `local-frame-histogram-drift-review` | Compare normalized grayscale histogram drift across declared sampled pairs. |
 | `caption-timecode-roundtrip-review` | Check integer milliseconds and canonical SRT timecode roundtrip. |
 | `subtitle-safe-linebreak-review` | Check measured word widths and explicitly specified line breaks against safe width. |
 | `local-frame-brightness-balance-review` | Compare median luminance of two declared regions within sampled frames. |
@@ -201,6 +205,10 @@ python -B -m unittest discover -s skills/subtitle-safe-linebreak-review/scripts 
 python -B -m unittest discover -s skills/local-frame-brightness-balance-review/tests -v
 python -B -m unittest discover -s skills/local-audio-crest-factor-review/tests -v
 python -B -m unittest discover -s tests -p test_rack_focus.py -v
+python -B -m unittest discover -s skills/subtitle-safe-word-highlight-plan/scripts -v
+python -B -m unittest discover -s skills/caption-gap-classification-review/scripts -v
+python -B -m unittest discover -s skills/local-frame-pixel-artifact-grid-review/tests -v
+python -B -m unittest discover -s skills/local-frame-histogram-drift-review/tests -v
 python -B skills/public-release-check/scripts/github_public_guard.py .
 ```
 

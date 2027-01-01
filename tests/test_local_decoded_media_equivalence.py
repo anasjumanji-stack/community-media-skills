@@ -13,6 +13,16 @@ class Review(unittest.TestCase):
             with self.assertRaises(ValueError):m.locate(root.name,'empty.mp4')
             (root/'sym.mp4').symlink_to('ok.mp4')
             with self.assertRaises(ValueError):m.locate(root.name,'sym.mp4')
+    @unittest.skipUnless(os.name=='posix' and Path('/proc/self/fd').exists(),'local descriptor support')
+    def test_descriptor_anchors_file(self):
+        with tempfile.TemporaryDirectory(dir='.') as d:
+            root=Path(d);p=root/'ok.mp4';p.write_bytes(b'original')
+            fd,path,fingerprint=m.open_input(root.name,'ok.mp4')
+            try:
+                p.rename(root/'renamed.mp4');p.write_bytes(b'replacement')
+                self.assertEqual(os.read(fd,64),b'original')
+                self.assertEqual(Path(path).read_bytes(),b'original')
+            finally:os.close(fd)
     @unittest.skipUnless(shutil.which('ffmpeg') and shutil.which('ffprobe'),'local ffmpeg required')
     def test_actual_sample_identity_and_changes(self):
         with tempfile.TemporaryDirectory(dir='.') as d:

@@ -1,5 +1,5 @@
 {
-  "version": "1.21.0",
+  "version": "1.22.0",
   "public_skills": [
     {
       "name": "local-video-preflight",
@@ -598,6 +598,30 @@
     {
       "name": "blender-camera-rack-focus-study",
       "description": "Animate stationary camera focus distance between fixed marked targets.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "subtitle-safe-word-highlight-plan",
+      "description": "Review explicit token activation windows and detect overlapping or missing highlights.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "caption-gap-classification-review",
+      "description": "Review full caption-free gap coverage and explicit manually reviewed classifications.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "local-frame-pixel-artifact-grid-review",
+      "description": "Compare declared grid-boundary finite differences with neighboring interior candidates.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "local-frame-histogram-drift-review",
+      "description": "Compare normalized grayscale histogram drift across declared sampled pairs.",
       "tier": "public",
       "price_usd": 0
     }

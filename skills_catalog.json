@@ -1,5 +1,5 @@
 {
-  "version": "1.28.0",
+  "version": "1.29.0",
   "public_skills": [
     {
       "name": "local-video-preflight",
@@ -784,6 +784,66 @@
     {
       "name": "local-audio-band-energy-screen",
       "description": "Compare representative frequency-group energy proxies in a bounded window.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "blender-camera-pedestal-study",
+      "description": "Animate camera height to reveal an elevated subject while checking framing.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "blender-morning-light-temperature-study",
+      "description": "Animate a fixed-position RGB lighting color transition with measured response.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "blender-rising-dust-motes-study",
+      "description": "Animate bounded seeded rising motes and their visible count.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "blender-root-branch-growth-study",
+      "description": "Animate connected root branches with measured junctions and growth.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "blender-reaction-gesture-study",
+      "description": "Animate a synthetic pointing reaction with evaluated hand direction.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "blender-cart-wheel-motion-study",
+      "description": "Animate a synthetic cart with four wheels and evaluated contact.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "local-audio-near-rail-run-review",
+      "description": "Review consecutive near-rail sample runs and measured durations.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "srt-to-vtt-verified-conversion",
+      "description": "Convert approved local SRT into WebVTT with verified text and time roundtrip.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "local-video-black-frame-run-review",
+      "description": "Group consecutive sampled near-black full-frame candidates.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "local-frame-reference-patch-relative-review",
+      "description": "Compare actual RGB means in matched explicit regions across two authorized videos.",
       "tier": "public",
       "price_usd": 0
     }

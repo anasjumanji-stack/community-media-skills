@@ -1,9 +1,19 @@
 # Local Video Quality Skills
 
-One hundred thirty-one original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow, OpenCV and Blender for the relevant production skills.
+One hundred forty-one original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow, OpenCV and Blender for the relevant production skills.
 
 | Skill | Description |
 |---|---|
+| `local-audio-near-rail-run-review` | Review consecutive near-rail sample runs and measured durations. |
+| `srt-to-vtt-verified-conversion` | Convert approved local SRT into WebVTT with verified text and time roundtrip. |
+| `local-video-black-frame-run-review` | Group consecutive sampled near-black full-frame candidates. |
+| `local-frame-reference-patch-relative-review` | Compare actual RGB means in matched explicit regions across two authorized videos. |
+| `blender-camera-pedestal-study` | Animate camera height to reveal an elevated subject while checking framing. |
+| `blender-morning-light-temperature-study` | Animate a fixed-position RGB lighting color transition with measured response. |
+| `blender-rising-dust-motes-study` | Animate bounded seeded rising motes and their visible count. |
+| `blender-root-branch-growth-study` | Animate connected root branches with measured junctions and growth. |
+| `blender-reaction-gesture-study` | Animate a synthetic pointing reaction with evaluated hand direction. |
+| `blender-cart-wheel-motion-study` | Animate a synthetic cart with four wheels and evaluated contact. |
 | `local-audio-attack-decay-envelope-review` | Measure bounded observed RMS rise and fall interval crossings within an explicit cue. |
 | `local-audio-band-energy-screen` | Compare representative frequency-group energy proxies in a bounded window. |
 | `blender-dewdrop-leaf-slide-study` | Animate an original bead sliding on a curved leaf with measured contact proxy. |
@@ -263,6 +273,16 @@ python -B -m unittest discover -s skills/local-frame-foreground-color-change-rev
 python -B -m unittest discover -s skills/local-frame-temporal-noise-screen/tests -v
 python -B -m unittest discover -s skills/local-audio-attack-decay-envelope-review/tests -v
 python -B -m unittest discover -s skills/local-audio-band-energy-screen/tests -v
+python -B -m unittest discover -s tests -p test_camera_pedestal.py -v
+python -B -m unittest discover -s tests -p test_morning_light.py -v
+blender -b --factory-startup --disable-autoexec -t 2 --python-exit-code 2 -P skills/blender-rising-dust-motes-study/scripts/test_motes.py
+blender -b --factory-startup --disable-autoexec -t 2 --python-exit-code 2 -P skills/blender-root-branch-growth-study/scripts/test_roots.py
+blender -b --factory-startup --disable-autoexec -t 2 --python-exit-code 2 -P skills/blender-reaction-gesture-study/tests/test_reaction.py
+blender -b --factory-startup --disable-autoexec -t 2 --python-exit-code 2 -P skills/blender-cart-wheel-motion-study/tests/test_cart.py
+python -B -m unittest discover -s skills/local-audio-near-rail-run-review/tests -v
+python -B -m unittest discover -s skills/srt-to-vtt-verified-conversion/scripts -v
+python -B -m unittest discover -s skills/local-video-black-frame-run-review/tests -v
+python -B -m unittest discover -s skills/local-frame-reference-patch-relative-review/tests -v
 python -B skills/public-release-check/scripts/github_public_guard.py .
 ```
 

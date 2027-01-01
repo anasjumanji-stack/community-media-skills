@@ -1,5 +1,5 @@
 {
-  "version": "1.7.0",
+  "version": "1.8.0",
   "public_skills": [
     {
       "name": "local-video-preflight",
@@ -136,6 +136,36 @@
     {
       "name": "dependency-license-manifest-review",
       "description": "Audit explicit dependency source, SPDX labels, commercial-use declarations, evidence freshness and attribution without making legal determinations.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "public-repo-release-diff-review",
+      "description": "Compare declared baseline, candidate, and intended public release text-file hashes and sizes without reading the repository.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "color-contrast-overlay-review",
+      "description": "Check contrast ratios of explicitly supplied opaque sRGB overlay colors; never infer rendered readability.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "api-response-fixture-review",
+      "description": "Check supplied synthetic response shapes against explicit status and field expectations, never a live or security verification.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "character-framing-review",
+      "description": "Audit supplied subject geometry and declared occlusion in planned shots; no actual pixel or visibility measurement.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "audio-window-drift-review",
+      "description": "Compare bounded selected windows of matching PCM WAVs to estimate coarse signed timing lag and drift; no editing or full-track proof.",
       "tier": "public",
       "price_usd": 0
     }

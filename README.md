@@ -1,6 +1,6 @@
 # Local Video Quality Skills
 
-Twenty-three original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow and OpenCV.
+Twenty-eight original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow and OpenCV.
 
 | Skill | Description |
 |---|---|
@@ -26,6 +26,11 @@ Twenty-three original reusable agent skills for local media QA. No external mode
 | `audio-peak-loudness-review` | Measure per-channel discrete sample peak, RMS, rail hits and DC offset. |
 | `motion-asset-provenance-review` | Audit declared cross-video exact-byte reuse, with a recurring-character exception. |
 | `dependency-license-manifest-review` | Review supplied dependency licensing and attribution declarations; no legal conclusions. |
+| `public-repo-release-diff-review` | Review supplied release file manifests against explicit intended changes. |
+| `color-contrast-overlay-review` | Check declared opaque sRGB contrast ratios using supplied thresholds. |
+| `api-response-fixture-review` | Check explicitly provided synthetic response shapes against declared requirements. |
+| `character-framing-review` | Review projected subject framing and declared action occlusion from supplied design metadata. |
+| `audio-window-drift-review` | Compare selected authorized PCM windows with bounded waveform correlation and coarse lag. |
 | `public-release-check` | Screen a deliberately staged text-only public release for likely credentials and unsafe file kinds; manual review still required. |
 
 ## Use
@@ -50,6 +55,10 @@ python -B -m unittest discover -s skills/caption-reading-rate-review/scripts -p 
 python -B -m unittest discover -s skills/audio-peak-loudness-review/tests -v
 python -B -m unittest discover -s skills/motion-asset-provenance-review/scripts -p test_review.py -v
 python -B -m unittest discover -s skills/dependency-license-manifest-review/scripts -p test_review.py -v
+python -B -m unittest discover -s skills/public-repo-release-diff-review/scripts -p test_review.py -v
+python -B -m unittest discover -s skills/color-contrast-overlay-review/scripts -p test_review.py -v
+python -B -m unittest discover -s skills/character-framing-review/tests -v
+python -B -m unittest discover -s skills/audio-window-drift-review/tests -v
 python -B skills/public-release-check/scripts/github_public_guard.py .
 ```
 

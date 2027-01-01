@@ -1,9 +1,17 @@
 # Local Video Quality Skills
 
-One hundred twenty-one original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow, OpenCV and Blender for the relevant production skills.
+One hundred twenty-nine original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow, OpenCV and Blender for the relevant production skills.
 
 | Skill | Description |
 |---|---|
+| `blender-dewdrop-leaf-slide-study` | Animate an original bead sliding on a curved leaf with measured contact proxy. |
+| `blender-seed-shell-opening-study` | Animate two original seed shells opening to reveal a stationary core. |
+| `blender-carrying-character-blocking-study` | Animate a toy-like carrier with independently checked two hand contacts. |
+| `blender-lid-lift-and-settle-study` | Animate a removable lid lifting, tilting and settling with clearance checks. |
+| `caption-number-format-consistency-review` | Review explicit paired cue numeric tokens with declared digit and separator formats. |
+| `subtitle-track-duration-edge-review` | Review declared subtitle display window and lead or tail limits. |
+| `local-frame-foreground-color-change-review` | Compare explicit matched ROI chromaticity and luminance difference. |
+| `local-frame-temporal-noise-screen` | Screen paired pixel differences within an explicitly declared static ROI. |
 | `blender-camera-follow-target-study` | Animate a moving target and following camera with measured screen margins. |
 | `blender-lantern-light-flicker-study` | Author bounded lantern light variation with measured luminance changes. |
 | `local-audio-peak-headroom-window-review` | Review discrete sample-peak headroom per channel and local window. |
@@ -243,6 +251,14 @@ python -B -m unittest discover -s skills/local-frame-region-occlusion-review/tes
 python -B -m unittest discover -s skills/local-frame-transition-flash-review/tests -v
 python -B -m unittest discover -s tests -p test_camera_follow.py -v
 python -B -m unittest discover -s tests -p test_lantern_flicker.py -v
+blender -b --factory-startup --disable-autoexec -t 2 --python-exit-code 2 -P skills/blender-dewdrop-leaf-slide-study/scripts/test_slide.py
+blender -b --factory-startup --disable-autoexec -t 2 --python-exit-code 2 -P skills/blender-seed-shell-opening-study/scripts/test_shell.py
+blender -b --factory-startup --disable-autoexec -t 2 --python-exit-code 2 -P skills/blender-carrying-character-blocking-study/tests/test_carry.py
+blender -b --factory-startup --disable-autoexec -t 2 --python-exit-code 2 -P skills/blender-lid-lift-and-settle-study/tests/test_lid.py
+python -B -m unittest discover -s skills/caption-number-format-consistency-review/scripts -v
+python -B -m unittest discover -s skills/subtitle-track-duration-edge-review/scripts -v
+python -B -m unittest discover -s skills/local-frame-foreground-color-change-review/tests -v
+python -B -m unittest discover -s skills/local-frame-temporal-noise-screen/tests -v
 python -B skills/public-release-check/scripts/github_public_guard.py .
 ```
 

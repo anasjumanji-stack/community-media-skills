@@ -1,5 +1,5 @@
 {
-  "version": "1.26.0",
+  "version": "1.27.0",
   "public_skills": [
     {
       "name": "local-video-preflight",
@@ -724,6 +724,54 @@
     {
       "name": "blender-lantern-light-flicker-study",
       "description": "Author bounded lantern light variation with measured luminance changes.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "blender-dewdrop-leaf-slide-study",
+      "description": "Animate an original bead sliding on a curved leaf with measured contact proxy.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "blender-seed-shell-opening-study",
+      "description": "Animate two original seed shells opening to reveal a stationary core.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "blender-carrying-character-blocking-study",
+      "description": "Animate a toy-like carrier with independently checked two hand contacts.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "blender-lid-lift-and-settle-study",
+      "description": "Animate a removable lid lifting, tilting and settling with clearance checks.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "caption-number-format-consistency-review",
+      "description": "Review explicit paired cue numeric tokens with declared digit and separator formats.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "subtitle-track-duration-edge-review",
+      "description": "Review declared subtitle display window and lead or tail limits.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "local-frame-foreground-color-change-review",
+      "description": "Compare explicit matched ROI chromaticity and luminance difference.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "local-frame-temporal-noise-screen",
+      "description": "Screen paired pixel differences within an explicitly declared static ROI.",
       "tier": "public",
       "price_usd": 0
     }

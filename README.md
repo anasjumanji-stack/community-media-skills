@@ -1,6 +1,6 @@
 # Local Video Quality Skills
 
-Seventeen original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow and OpenCV.
+Twenty-three original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow and OpenCV.
 
 | Skill | Description |
 |---|---|
@@ -20,6 +20,12 @@ Seventeen original reusable agent skills for local media QA. No external model, 
 | `api-reverse-engineer` | Infer API shapes from authorized sanitized observation summaries offline; no live probing or replay. |
 | `shot-timeline-continuity-review` | Review declared timing continuity, unique events, hints and optional CTA. |
 | `rolling-publish-window-review` | Calculate conservative recorded rolling/calendar windows, fail closed on missing evidence. |
+| `audio-silence-window-review` | Review quiet audio windows and onset estimates from authorized PCM WAV. |
+| `caption-reading-rate-review` | Review planned per-language reading rates, exposures, and cue overlaps without text or footage. |
+| `api-shape-regression-review` | Compare sanitized API shape inventories offline for observed contract changes. |
+| `audio-peak-loudness-review` | Measure per-channel discrete sample peak, RMS, rail hits and DC offset. |
+| `motion-asset-provenance-review` | Audit declared cross-video exact-byte reuse, with a recurring-character exception. |
+| `dependency-license-manifest-review` | Review supplied dependency licensing and attribution declarations; no legal conclusions. |
 | `public-release-check` | Screen a deliberately staged text-only public release for likely credentials and unsafe file kinds; manual review still required. |
 
 ## Use
@@ -39,6 +45,11 @@ python -B -m unittest discover -s skills/relative-age-metrics-comparison/scripts
 python -B -m unittest discover -s skills/qr-reel-frame-check/tests -v
 python -B -m unittest discover -s skills/safe-area-layout-review/tests -v
 python -B -m unittest discover -s skills/rolling-publish-window-review/scripts -p test_review.py -v
+python -B -m unittest discover -s skills/audio-silence-window-review/tests -v
+python -B -m unittest discover -s skills/caption-reading-rate-review/scripts -p test_review.py -v
+python -B -m unittest discover -s skills/audio-peak-loudness-review/tests -v
+python -B -m unittest discover -s skills/motion-asset-provenance-review/scripts -p test_review.py -v
+python -B -m unittest discover -s skills/dependency-license-manifest-review/scripts -p test_review.py -v
 python -B skills/public-release-check/scripts/github_public_guard.py .
 ```
 

@@ -1,5 +1,5 @@
 {
-  "version": "1.6.0",
+  "version": "1.7.0",
   "public_skills": [
     {
       "name": "local-video-preflight",
@@ -100,6 +100,42 @@
     {
       "name": "rolling-publish-window-review",
       "description": "Calculate conservative local-ledger rolling and calendar limits while withholding capacity if records are unknown or incomplete.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "audio-silence-window-review",
+      "description": "Review explicit authorized PCM WAV for leading, internal and trailing quiet windows at a declared RMS threshold; no editing.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "caption-reading-rate-review",
+      "description": "Review planned caption count rates, exposures and cue collisions with supplied language-specific limits, without inspecting text or footage.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "api-shape-regression-review",
+      "description": "Compare offline sanitized API shape inventories for observed endpoint, status, type and missingness changes without a live API check.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "audio-peak-loudness-review",
+      "description": "Review discrete sample peak, RMS, digital rail count and DC offset from authorized local PCM audio.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "motion-asset-provenance-review",
+      "description": "Review declared exact-byte still/model/animation reuse across videos, distinguishing approved recurring character models.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "dependency-license-manifest-review",
+      "description": "Audit explicit dependency source, SPDX labels, commercial-use declarations, evidence freshness and attribution without making legal determinations.",
       "tier": "public",
       "price_usd": 0
     }

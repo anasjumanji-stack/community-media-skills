@@ -1,5 +1,5 @@
 {
-  "version": "1.12.0",
+  "version": "1.13.0",
   "public_skills": [
     {
       "name": "local-video-preflight",
@@ -322,6 +322,54 @@
     {
       "name": "local-frame-sharpness-review",
       "description": "Measure sampled local decoded video grayscale edge proxies at a controlled scale; no sharpness certification or editing.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "local-overlay-composite-preview",
+      "description": "Alpha-composite two explicitly authorized PNGs at exact in-bounds coordinates in memory without modifying originals.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "blender-water-reflection-study",
+      "description": "Compare local synthetic physically motivated water-like surface roughness with actual reflected scene geometry.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "blender-gesture-arc-study",
+      "description": "Create a new synthetic articulated two-link arm with eased reaching/pointing/returning keyframes.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "blender-compositor-grade-study",
+      "description": "Compare an original tiny Blender render with an explicit compositor exposure, contrast and saturation candidate.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "blender-depth-of-field-study",
+      "description": "Compare actual synthetic near/far camera focus on three depth subjects using fixed-camera Blender renders.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "local-video-loudness-screen",
+      "description": "Measure full-stream FFmpeg EBU R128 integrated loudness and estimated true peak against explicit thresholds, without editing.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "subtitle-safe-zone-preview",
+      "description": "Generate a transparent geometry-only editor guide over the explicit local canvas dimensions with declared safe and overlay rectangles.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "blender-motion-path-sample-review",
+      "description": "Sample actual evaluated synthetic object and camera paths each frame and flag large displacements or camera-only motion.",
       "tier": "public",
       "price_usd": 0
     }

@@ -1,6 +1,6 @@
 # Local Video Quality Skills
 
-Fifty-four original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow, OpenCV and Blender for the relevant production skills.
+Sixty-two original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow, OpenCV and Blender for the relevant production skills.
 
 | Skill | Description |
 |---|---|
@@ -57,6 +57,14 @@ Fifty-four original reusable agent skills for local media QA. No external model,
 | `blender-soil-crack-study` | Prototype keyframed matched soil-mesh separation with a fixed camera. |
 | `blender-plant-growth-study` | Prototype actual seed opening, stem emergence and leaf unfolding. |
 | `local-frame-sharpness-review` | Sample controlled grayscale edge proxies from actual video frames. |
+| `local-overlay-composite-preview` | Preview precise in-bounds local PNG alpha composition without altering originals. |
+| `blender-water-reflection-study` | Compare actual synthetic dielectric roughness and reflection appearance. |
+| `blender-gesture-arc-study` | Build a two-link arm proxy with eased reaching and returning keys. |
+| `blender-compositor-grade-study` | Compare explicit exposure/contrast/saturation on synthetic render swatches. |
+| `blender-depth-of-field-study` | Compare actual Blender near and far focus with fixed camera. |
+| `local-video-loudness-screen` | Measure actual full-stream integrated loudness and estimated true peak, without normalization. |
+| `subtitle-safe-zone-preview` | Draw transparent safe-area and subtitle-block geometry guides from a declared layout. |
+| `blender-motion-path-sample-review` | Evaluate synthetic keyframed object/camera paths and large step flags. |
 | `public-release-check` | Screen a deliberately staged text-only public release for likely credentials and unsafe file kinds; manual review still required. |
 
 ## Use
@@ -110,6 +118,14 @@ blender -b --factory-startup -t 2 --python-exit-code 2 -P skills/blender-soil-cr
 blender -b --factory-startup -t 2 --python-exit-code 2 -P skills/blender-soil-crack-study/tests/test_render.py
 blender -b --factory-startup -t 2 --python-exit-code 2 -P skills/blender-plant-growth-study/scripts/test_growth.py
 python -B -m unittest discover -s skills/local-frame-sharpness-review/tests -v
+python -B -m unittest discover -s skills/local-overlay-composite-preview/scripts -p test_composite.py -v
+python -B -m unittest discover -s skills/blender-water-reflection-study/tests -p test_math.py -v
+blender -b --factory-startup -t 2 --python-exit-code 2 -P skills/blender-water-reflection-study/tests/test_blender.py
+blender -b --factory-startup -t 2 --python-exit-code 2 -P skills/blender-water-reflection-study/tests/test_render.py
+blender -b -t 2 --python-exit-code 1 -P skills/blender-gesture-arc-study/tests/test_gesture.py
+blender -b --factory-startup -t 2 --python-exit-code 2 -P skills/blender-depth-of-field-study/scripts/test_dof.py
+python -B -m unittest discover -s skills/local-video-loudness-screen/tests -v
+python -B -m unittest discover -s skills/subtitle-safe-zone-preview/scripts -p test_guide.py -v
 python -B skills/public-release-check/scripts/github_public_guard.py .
 ```
 

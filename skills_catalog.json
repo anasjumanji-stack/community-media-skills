@@ -1,5 +1,5 @@
 {
-  "version": "1.5.0",
+  "version": "1.6.0",
   "public_skills": [
     {
       "name": "local-video-preflight",
@@ -82,6 +82,24 @@
     {
       "name": "safe-area-layout-review",
       "description": "Review explicit per-shot overlay rectangle geometry for crop, overlap and safe-region boundaries; not actual footage or legibility.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "api-reverse-engineer",
+      "description": "Infer observed API shapes from explicitly authorized sanitized request/response summaries; no probing, replay, or network.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "shot-timeline-continuity-review",
+      "description": "Check declared shot/event IDs, exact timestamps, gaps, overlaps, distinct hint labels and optional CTA duration.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "rolling-publish-window-review",
+      "description": "Calculate conservative local-ledger rolling and calendar limits while withholding capacity if records are unknown or incomplete.",
       "tier": "public",
       "price_usd": 0
     }

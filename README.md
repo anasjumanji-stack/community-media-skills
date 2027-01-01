@@ -1,6 +1,6 @@
 # Local Video Quality Skills
 
-Fourteen original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow and OpenCV.
+Seventeen original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow and OpenCV.
 
 | Skill | Description |
 |---|---|
@@ -17,6 +17,9 @@ Fourteen original reusable agent skills for local media QA. No external model, a
 | `qr-reel-frame-check` | Decode the exact expected QR payload independently at three final MP4 frame times. |
 | `verse-range-overlap-review` | Review declared numbered ranges for independent-pair overlap and mismatched paired references. |
 | `safe-area-layout-review` | Check supplied overlay rectangle geometry, crop, safe boundaries and overlaps. |
+| `api-reverse-engineer` | Infer API shapes from authorized sanitized observation summaries offline; no live probing or replay. |
+| `shot-timeline-continuity-review` | Review declared timing continuity, unique events, hints and optional CTA. |
+| `rolling-publish-window-review` | Calculate conservative recorded rolling/calendar windows, fail closed on missing evidence. |
 | `public-release-check` | Screen a deliberately staged text-only public release for likely credentials and unsafe file kinds; manual review still required. |
 
 ## Use
@@ -35,6 +38,7 @@ python -B -m unittest discover -s skills/image-improvement-comparison/scripts -p
 python -B -m unittest discover -s skills/relative-age-metrics-comparison/scripts -p test_compare.py -v
 python -B -m unittest discover -s skills/qr-reel-frame-check/tests -v
 python -B -m unittest discover -s skills/safe-area-layout-review/tests -v
+python -B -m unittest discover -s skills/rolling-publish-window-review/scripts -p test_review.py -v
 python -B skills/public-release-check/scripts/github_public_guard.py .
 ```
 

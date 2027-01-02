@@ -1,5 +1,5 @@
 {
-  "version": "1.47.0",
+  "version": "1.48.0",
   "public_skills": [
     {
       "name": "local-video-preflight",
@@ -1108,6 +1108,12 @@
     {
       "name": "local-convex-safe-area-review",
       "description": "Measure convex polygon safe-area breaches, canvas crop and same-shot overlap from explicit layout geometry.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "subject-similarity-compensated-motion-review",
+      "description": "Measure subject motion relative to matched landmarks after a gated orientation-preserving similarity fit.",
       "tier": "public",
       "price_usd": 0
     }

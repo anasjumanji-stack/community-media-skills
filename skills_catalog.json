@@ -1,5 +1,5 @@
 {
-  "version": "1.49.0",
+  "version": "1.50.0",
   "public_skills": [
     {
       "name": "local-video-preflight",
@@ -1120,6 +1120,12 @@
     {
       "name": "annotated-object-state-progression-review",
       "description": "Compare human-reviewed visual state checkpoints and flag repeated states or incomplete evidence.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "local-srt-reviewed-payload-integrity",
+      "description": "Compare exact approved subtitle cue payloads and separately identify timing edits.",
       "tier": "public",
       "price_usd": 0
     }

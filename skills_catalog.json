@@ -1,5 +1,5 @@
 {
-  "version": "1.50.0",
+  "version": "1.51.0",
   "public_skills": [
     {
       "name": "local-video-preflight",
@@ -1126,6 +1126,12 @@
     {
       "name": "local-srt-reviewed-payload-integrity",
       "description": "Compare exact approved subtitle cue payloads and separately identify timing edits.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "local-frame-boundary-separation-review",
+      "description": "Measure native RGB silhouette-side and neighboring background pixel-pair luminance ratios from actual frames.",
       "tier": "public",
       "price_usd": 0
     }

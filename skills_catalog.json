@@ -1,5 +1,5 @@
 {
-  "version": "1.39.0",
+  "version": "1.40.0",
   "public_skills": [
     {
       "name": "local-video-preflight",
@@ -1060,6 +1060,12 @@
     {
       "name": "local-pcm-linear-crossfade",
       "description": "Join two compatible authorized PCM WAV clips with exact nonoverlap samples and a bounded integer-frame linear crossfade.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "local-srt-cut-map-conform",
+      "description": "Conform reviewed captions to explicit hard-cut keep ranges, with exact millisecond mapping and boundary review counts.",
       "tier": "public",
       "price_usd": 0
     }

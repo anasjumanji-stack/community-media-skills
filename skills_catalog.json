@@ -1,5 +1,5 @@
 {
-  "version": "1.37.0",
+  "version": "1.38.0",
   "public_skills": [
     {
       "name": "local-video-preflight",
@@ -1048,6 +1048,12 @@
     {
       "name": "local-png-alpha-bounds-review",
       "description": "Measure exact alpha-threshold support bounds, opacity counts and declared margin flags.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "local-png-transparent-margin-trim",
+      "description": "Trim only fully transparent padding with exact RGBA preservation and original placement offset.",
       "tier": "public",
       "price_usd": 0
     }

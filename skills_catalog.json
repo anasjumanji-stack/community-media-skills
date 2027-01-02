@@ -1,5 +1,5 @@
 {
-  "version": "1.44.0",
+  "version": "1.45.0",
   "public_skills": [
     {
       "name": "local-video-preflight",
@@ -1090,6 +1090,12 @@
     {
       "name": "local-ocr-text-evidence-review",
       "description": "Compare supplied OCR evidence to approved ordered text fragments with strict normalization, unknown status, and duplicate-line review.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "subject-translation-compensated-motion-review",
+      "description": "Review supplied subject observations against matched stable anchors, measuring relative displacement under a translation-only model.",
       "tier": "public",
       "price_usd": 0
     }

@@ -1,5 +1,5 @@
 {
-  "version": "1.43.0",
+  "version": "1.44.0",
   "public_skills": [
     {
       "name": "local-video-preflight",
@@ -1084,6 +1084,12 @@
     {
       "name": "local-rgba-premultiplied-buffer",
       "description": "Export explicitly declared straight-alpha PNG to encoded-channel premultiplied raw RGBA8 with exact alpha, stride and hash receipt.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "local-ocr-text-evidence-review",
+      "description": "Compare supplied OCR evidence to approved ordered text fragments with strict normalization, unknown status, and duplicate-line review.",
       "tier": "public",
       "price_usd": 0
     }

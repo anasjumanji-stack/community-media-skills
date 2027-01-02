@@ -1,5 +1,5 @@
 {
-  "version": "1.36.0",
+  "version": "1.37.0",
   "public_skills": [
     {
       "name": "local-video-preflight",
@@ -1042,6 +1042,12 @@
     {
       "name": "local-frame-to-pcm-grid-plan",
       "description": "Map rational constant-rate video boundaries to integer PCM slots without accumulating rounding drift.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "local-png-alpha-bounds-review",
+      "description": "Measure exact alpha-threshold support bounds, opacity counts and declared margin flags.",
       "tier": "public",
       "price_usd": 0
     }

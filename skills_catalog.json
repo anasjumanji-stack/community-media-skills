@@ -1,5 +1,5 @@
 {
-  "version": "1.38.0",
+  "version": "1.39.0",
   "public_skills": [
     {
       "name": "local-video-preflight",
@@ -1054,6 +1054,12 @@
     {
       "name": "local-png-transparent-margin-trim",
       "description": "Trim only fully transparent padding with exact RGBA preservation and original placement offset.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "local-pcm-linear-crossfade",
+      "description": "Join two compatible authorized PCM WAV clips with exact nonoverlap samples and a bounded integer-frame linear crossfade.",
       "tier": "public",
       "price_usd": 0
     }

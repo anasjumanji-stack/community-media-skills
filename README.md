@@ -1,9 +1,10 @@
 # Local Video Quality Skills
 
-One hundred ninety original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow, OpenCV and Blender for the relevant production skills.
+One hundred ninety-one original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow, OpenCV and Blender for the relevant production skills.
 
 | Skill | Description |
 |---|---|
+| `annotated-relative-outline-area-review` | Review exact projected prop/control outline areas across actual frames, flagging apparent shrink or stretch. |
 | `local-registered-zone-activity-review` | Compare registered target-zone and static-control native pixel activity across actual frame samples. |
 | `local-frame-boundary-separation-review` | Measure native RGB silhouette-side and neighboring background pixel-pair luminance ratios from actual frames. |
 | `local-srt-reviewed-payload-integrity` | Compare exact approved subtitle cue payloads and separately identify timing edits. |

@@ -1,5 +1,5 @@
 {
-  "version": "1.52.0",
+  "version": "1.53.0",
   "public_skills": [
     {
       "name": "local-video-preflight",
@@ -1138,6 +1138,12 @@
     {
       "name": "local-registered-zone-activity-review",
       "description": "Compare registered target-zone and static-control native pixel activity across actual frame samples.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "annotated-relative-outline-area-review",
+      "description": "Review exact projected prop/control outline areas across actual frames, flagging apparent shrink or stretch.",
       "tier": "public",
       "price_usd": 0
     }

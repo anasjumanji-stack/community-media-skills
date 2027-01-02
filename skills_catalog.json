@@ -1,5 +1,5 @@
 {
-  "version": "1.45.0",
+  "version": "1.46.0",
   "public_skills": [
     {
       "name": "local-video-preflight",
@@ -1096,6 +1096,12 @@
     {
       "name": "subject-translation-compensated-motion-review",
       "description": "Review supplied subject observations against matched stable anchors, measuring relative displacement under a translation-only model.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "annotated-action-beat-evidence-review",
+      "description": "Compare observed action timing brackets to approved beat windows, flagging missing, uncertain or out-of-window evidence.",
       "tier": "public",
       "price_usd": 0
     }

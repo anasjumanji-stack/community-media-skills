@@ -1,9 +1,10 @@
 # Local Video Quality Skills
 
-One hundred eighty-three original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow, OpenCV and Blender for the relevant production skills.
+One hundred eighty-four original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow, OpenCV and Blender for the relevant production skills.
 
 | Skill | Description |
 |---|---|
+| `annotated-action-beat-evidence-review` | Compare observed action timing brackets to approved beat windows, flagging missing, uncertain or out-of-window evidence. |
 | `subject-translation-compensated-motion-review` | Review supplied subject observations against matched stable anchors, measuring relative displacement under a translation-only model. |
 | `local-ocr-text-evidence-review` | Compare supplied OCR evidence to approved ordered text fragments with strict normalization, unknown status, and duplicate-line review. |
 | `local-rgba-premultiplied-buffer` | Export explicitly declared straight-alpha PNG to encoded-channel premultiplied raw RGBA8 with exact alpha, stride and hash receipt. |
@@ -367,6 +368,7 @@ python -B -m unittest discover -s skills/local-pcm-hard-splice-review/scripts -v
 python -B -m unittest discover -s skills/local-rgba-premultiplied-buffer/scripts -v
 python -B -m unittest discover -s skills/local-ocr-text-evidence-review/scripts -v
 python -B -m unittest discover -s skills/subject-translation-compensated-motion-review/scripts -v
+python -B -m unittest discover -s skills/annotated-action-beat-evidence-review/scripts -v
 python -B skills/public-release-partitioned-review/scripts/review.py . --batch-size 250
 ```
 

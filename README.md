@@ -1,9 +1,10 @@
 # Local Video Quality Skills
 
-One hundred eighty-six original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow, OpenCV and Blender for the relevant production skills.
+One hundred eighty-seven original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow, OpenCV and Blender for the relevant production skills.
 
 | Skill | Description |
 |---|---|
+| `annotated-object-state-progression-review` | Compare human-reviewed visual state checkpoints and flag repeated states or incomplete evidence. |
 | `subject-similarity-compensated-motion-review` | Measure subject motion relative to matched landmarks after a gated orientation-preserving similarity fit. |
 | `local-convex-safe-area-review` | Measure convex polygon safe-area breaches, canvas crop and same-shot overlap from explicit layout geometry. |
 | `annotated-action-beat-evidence-review` | Compare observed action timing brackets to approved beat windows, flagging missing, uncertain or out-of-window evidence. |

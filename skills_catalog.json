@@ -1,5 +1,5 @@
 {
-  "version": "1.48.0",
+  "version": "1.49.0",
   "public_skills": [
     {
       "name": "local-video-preflight",
@@ -1114,6 +1114,12 @@
     {
       "name": "subject-similarity-compensated-motion-review",
       "description": "Measure subject motion relative to matched landmarks after a gated orientation-preserving similarity fit.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "annotated-object-state-progression-review",
+      "description": "Compare human-reviewed visual state checkpoints and flag repeated states or incomplete evidence.",
       "tier": "public",
       "price_usd": 0
     }

@@ -1,5 +1,5 @@
 {
-  "version": "1.54.0",
+  "version": "1.55.0",
   "public_skills": [
     {
       "name": "local-video-preflight",
@@ -1150,6 +1150,12 @@
     {
       "name": "annotated-projected-contact-sustain-review",
       "description": "Review manually marked hand/prop projected gaps and sampled contact evidence with uncertainty.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "local-periodic-stratum-texture-tile",
+      "description": "Generate original periodic rock/soil RGB tiles with decoded-pixel and wrapped-boundary evidence.",
       "tier": "public",
       "price_usd": 0
     }

@@ -1,5 +1,5 @@
 {
-  "version": "1.41.0",
+  "version": "1.42.0",
   "public_skills": [
     {
       "name": "local-video-preflight",
@@ -1072,6 +1072,12 @@
     {
       "name": "local-rgba-sprite-atlas-grid",
       "description": "Build exact native RGBA sprite grids with transparent gutters, tile coordinate receipts and verified tile reconstruction.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "local-pcm-hard-splice-review",
+      "description": "Rank explicit nearby PCM hard-join cut pairs by worst-channel sample step and slope discontinuity without editing audio.",
       "tier": "public",
       "price_usd": 0
     }

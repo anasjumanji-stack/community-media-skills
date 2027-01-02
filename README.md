@@ -1,9 +1,10 @@
 # Local Video Quality Skills
 
-One hundred eighty-four original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow, OpenCV and Blender for the relevant production skills.
+One hundred eighty-five original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow, OpenCV and Blender for the relevant production skills.
 
 | Skill | Description |
 |---|---|
+| `local-convex-safe-area-review` | Measure convex polygon safe-area breaches, canvas crop and same-shot overlap from explicit layout geometry. |
 | `annotated-action-beat-evidence-review` | Compare observed action timing brackets to approved beat windows, flagging missing, uncertain or out-of-window evidence. |
 | `subject-translation-compensated-motion-review` | Review supplied subject observations against matched stable anchors, measuring relative displacement under a translation-only model. |
 | `local-ocr-text-evidence-review` | Compare supplied OCR evidence to approved ordered text fragments with strict normalization, unknown status, and duplicate-line review. |

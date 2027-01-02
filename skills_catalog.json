@@ -1,5 +1,5 @@
 {
-  "version": "1.46.0",
+  "version": "1.47.0",
   "public_skills": [
     {
       "name": "local-video-preflight",
@@ -1102,6 +1102,12 @@
     {
       "name": "annotated-action-beat-evidence-review",
       "description": "Compare observed action timing brackets to approved beat windows, flagging missing, uncertain or out-of-window evidence.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "local-convex-safe-area-review",
+      "description": "Measure convex polygon safe-area breaches, canvas crop and same-shot overlap from explicit layout geometry.",
       "tier": "public",
       "price_usd": 0
     }

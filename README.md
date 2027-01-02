@@ -1,9 +1,10 @@
 # Local Video Quality Skills
 
-One hundred seventy-eight original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow, OpenCV and Blender for the relevant production skills.
+One hundred seventy-nine original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow, OpenCV and Blender for the relevant production skills.
 
 | Skill | Description |
 |---|---|
+| `local-rgba-sprite-atlas-grid` | Build exact native RGBA sprite grids with transparent gutters, tile coordinate receipts and verified tile reconstruction. |
 | `local-srt-cut-map-conform` | Conform reviewed captions to explicit hard-cut keep ranges, with exact millisecond mapping and boundary review counts. |
 | `local-pcm-linear-crossfade` | Join two compatible authorized PCM WAV clips with exact nonoverlap samples and a bounded integer-frame linear crossfade. |
 | `local-png-transparent-margin-trim` | Trim only fully transparent padding with exact RGBA preservation and original placement offset. |
@@ -357,6 +358,7 @@ python -B -m unittest discover -s skills/local-png-alpha-bounds-review/scripts -
 python -B -m unittest discover -s skills/local-png-transparent-margin-trim/scripts -v
 python -B -m unittest discover -s skills/local-pcm-linear-crossfade/scripts -v
 python -B -m unittest discover -s skills/local-srt-cut-map-conform/scripts -v
+python -B -m unittest discover -s skills/local-rgba-sprite-atlas-grid/scripts -v
 python -B skills/public-release-partitioned-review/scripts/review.py . --batch-size 250
 ```
 

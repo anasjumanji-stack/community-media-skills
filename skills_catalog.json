@@ -1,5 +1,5 @@
 {
-  "version": "1.55.0",
+  "version": "1.56.0",
   "public_skills": [
     {
       "name": "local-video-preflight",
@@ -1156,6 +1156,12 @@
     {
       "name": "local-periodic-stratum-texture-tile",
       "description": "Generate original periodic rock/soil RGB tiles with decoded-pixel and wrapped-boundary evidence.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "local-connected-twig-leaf-obj",
+      "description": "Generate original connected twig and leaf OBJ geometry with validated attachment indices and component evidence.",
       "tier": "public",
       "price_usd": 0
     }

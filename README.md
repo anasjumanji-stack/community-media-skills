@@ -1,9 +1,10 @@
 # Local Video Quality Skills
 
-One hundred ninety-three original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow, OpenCV and Blender for the relevant production skills.
+One hundred ninety-four original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow, OpenCV and Blender for the relevant production skills.
 
 | Skill | Description |
 |---|---|
+| `local-connected-twig-leaf-obj` | Generate original connected twig and leaf OBJ geometry with validated attachment indices and component evidence. |
 | `local-periodic-stratum-texture-tile` | Generate original periodic rock/soil RGB tiles with decoded-pixel and wrapped-boundary evidence. |
 | `annotated-projected-contact-sustain-review` | Review manually marked hand/prop projected gaps and sampled contact evidence with uncertainty. |
 | `annotated-relative-outline-area-review` | Review exact projected prop/control outline areas across actual frames, flagging apparent shrink or stretch. |
@@ -206,6 +207,7 @@ Run the offline synthetic suites:
 
 ```bash
 python -B -m unittest discover -s tests -v
+python -B -m unittest discover -s skills/local-connected-twig-leaf-obj/scripts -v
 python -B -m unittest discover -s skills/public-release-check/scripts -p test_guard.py -v
 python -B -m unittest discover -s skills/scene-choreography/scripts -p test_plan_motion.py -v
 python -B -m unittest discover -s skills/asset-duplicate-review/scripts -p test_review.py -v

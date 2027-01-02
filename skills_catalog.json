@@ -1,5 +1,5 @@
 {
-  "version": "1.42.0",
+  "version": "1.43.0",
   "public_skills": [
     {
       "name": "local-video-preflight",
@@ -1078,6 +1078,12 @@
     {
       "name": "local-pcm-hard-splice-review",
       "description": "Rank explicit nearby PCM hard-join cut pairs by worst-channel sample step and slope discontinuity without editing audio.",
+      "tier": "public",
+      "price_usd": 0
+    },
+    {
+      "name": "local-rgba-premultiplied-buffer",
+      "description": "Export explicitly declared straight-alpha PNG to encoded-channel premultiplied raw RGBA8 with exact alpha, stride and hash receipt.",
       "tier": "public",
       "price_usd": 0
     }

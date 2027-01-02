@@ -1,9 +1,10 @@
 # Local Video Quality Skills
 
-One hundred eighty original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow, OpenCV and Blender for the relevant production skills.
+One hundred eighty-one original reusable agent skills for local media QA. No external model, account, subscription, hosted API, or paid service is required or invoked. The code is independently written with Python's standard library, existing FFmpeg/FFprobe binaries and optional local Pillow, OpenCV and Blender for the relevant production skills.
 
 | Skill | Description |
 |---|---|
+| `local-rgba-premultiplied-buffer` | Export explicitly declared straight-alpha PNG to encoded-channel premultiplied raw RGBA8 with exact alpha, stride and hash receipt. |
 | `local-pcm-hard-splice-review` | Rank explicit nearby PCM hard-join cut pairs by worst-channel sample step and slope discontinuity without editing audio. |
 | `local-rgba-sprite-atlas-grid` | Build exact native RGBA sprite grids with transparent gutters, tile coordinate receipts and verified tile reconstruction. |
 | `local-srt-cut-map-conform` | Conform reviewed captions to explicit hard-cut keep ranges, with exact millisecond mapping and boundary review counts. |
@@ -361,6 +362,7 @@ python -B -m unittest discover -s skills/local-pcm-linear-crossfade/scripts -v
 python -B -m unittest discover -s skills/local-srt-cut-map-conform/scripts -v
 python -B -m unittest discover -s skills/local-rgba-sprite-atlas-grid/scripts -v
 python -B -m unittest discover -s skills/local-pcm-hard-splice-review/scripts -v
+python -B -m unittest discover -s skills/local-rgba-premultiplied-buffer/scripts -v
 python -B skills/public-release-partitioned-review/scripts/review.py . --batch-size 250
 ```
 
